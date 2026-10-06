@@ -438,7 +438,6 @@
        WHY US TAB — PROFESSIONAL REBUILD
        ============================================================ */
 
-    /* --- Hero-style section header for Why Us --- */
     .why-header {
       position: relative;
       padding: 55px 40px 50px;
@@ -495,7 +494,6 @@
       line-height: 1.7;
     }
 
-    /* --- Stats strip --- */
     .why-stats {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -561,7 +559,6 @@
       letter-spacing: 0.2px;
     }
 
-    /* --- Feature grid --- */
     .why-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -634,7 +631,6 @@
       color: var(--text-body);
     }
 
-    /* --- Process timeline --- */
     .why-process {
       background: var(--bg-white);
       border-radius: var(--radius);
@@ -712,7 +708,6 @@
       line-height: 1.6;
     }
 
-    /* --- Comparison --- */
     .why-compare {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -786,7 +781,6 @@
     .compare-col.us li i { color: var(--secondary); }
     .compare-col.them li i { color: #cbd5e1; }
 
-    /* --- Trust badges strip --- */
     .why-trust {
       background: var(--bg-white);
       border-radius: var(--radius);
@@ -842,7 +836,6 @@
       line-height: 1.35;
     }
 
-    /* --- Guarantee / CTA --- */
     .why-guarantee {
       padding: 55px 40px;
       border-radius: var(--radius);
@@ -908,7 +901,6 @@
       flex-wrap: wrap;
     }
 
-    /* Reveal delays for why-us */
     .wd-1 { transition-delay: 0.05s; }
     .wd-2 { transition-delay: 0.12s; }
     .wd-3 { transition-delay: 0.19s; }
@@ -947,9 +939,6 @@
     }
     .contact-form button { border: none; width: 100%; padding: 14px; font-size: 1rem; }
 
-    /* ============================================================
-       CONTACT ACTION CARDS
-       ============================================================ */
     .contact-action-list { display: flex; flex-direction: column; gap: 14px; margin-top: 25px; margin-bottom: 25px; }
     .contact-action {
       display: flex; align-items: center; gap: 15px;
@@ -976,9 +965,6 @@
     .contact-action .action-arrow { margin-left: auto; color: var(--text-body); font-size: 0.85rem; transition: var(--transition); }
     .contact-action:hover .action-arrow { color: var(--primary); transform: translateX(3px); }
 
-    /* ============================================================
-       CONTACT INFO
-       ============================================================ */
     .contact-info .info-line {
       display: flex; align-items: flex-start; gap: 12px;
       margin-bottom: 14px; font-size: 0.98rem;
@@ -1151,6 +1137,58 @@
     }
     .client-tag.outlet i { margin-right: 4px; font-size: 0.7rem; }
 
+    .client-tag.web {
+      background: linear-gradient(135deg, rgba(0, 168, 255, 0.15), rgba(0, 184, 148, 0.15));
+      color: var(--primary);
+      border: 1px solid rgba(0, 168, 255, 0.35);
+    }
+    .client-tag.web i { margin-right: 4px; font-size: 0.7rem; }
+
+    /* Website client card (clickable showcase) */
+    .client-card.website {
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+    }
+    .client-card.website::before {
+      background: linear-gradient(180deg, var(--accent), #f9b93b, var(--primary));
+    }
+    .client-card.website .client-avatar {
+      background: linear-gradient(135deg, var(--accent), #f9b93b);
+      color: var(--text-dark);
+    }
+    .client-card.website .visit-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 4px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--primary);
+      transition: var(--transition);
+    }
+    .client-card.website:hover .visit-link { color: var(--primary-dark); gap: 12px; }
+    .client-card.website .visit-link i { font-size: 0.72rem; }
+
+    .website-badge {
+      position: absolute;
+      top: 14px; right: 14px;
+      background: linear-gradient(135deg, var(--accent), #f9b93b);
+      color: var(--text-dark);
+      font-size: 0.63rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      padding: 5px 11px;
+      border-radius: 50px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      box-shadow: 0 3px 10px rgba(253, 203, 110, 0.45);
+      text-transform: uppercase;
+      z-index: 2;
+    }
+    .website-badge i { font-size: 0.68rem; }
+
     .pos-badge {
       position: absolute; top: 14px; right: 14px;
       background: linear-gradient(135deg, var(--accent), #f9b93b);
@@ -1311,7 +1349,6 @@
       .service-area-map { min-height: 380px; }
       .service-area-map iframe { min-height: 380px; }
 
-      /* Why Us */
       .why-stats { grid-template-columns: repeat(2, 1fr); }
       .why-grid { grid-template-columns: repeat(2, 1fr); }
       .process-steps { grid-template-columns: repeat(2, 1fr); }
@@ -1341,10 +1378,8 @@
       .cta-banner { padding: 35px 22px; }
       .cta-banner h2 { font-size: 1.5rem; }
 
-      /* Services */
       .services-grid { grid-template-columns: 1fr; }
 
-      /* Why Us */
       .why-header { padding: 42px 22px 38px; }
       .why-stats { grid-template-columns: 1fr 1fr; gap: 15px; }
       .why-grid { grid-template-columns: 1fr; }
@@ -1365,7 +1400,6 @@
       .map-legend { display: none; }
       .hero-features { gap: 12px; font-size: 0.8rem; }
 
-      /* Why Us */
       .why-stats { grid-template-columns: 1fr; }
       .trust-badges { grid-template-columns: 1fr; }
     }
@@ -1625,7 +1659,7 @@
             </div>
           </div>
 
-          <!-- Web Designing (NEW) -->
+          <!-- Web Designing -->
           <div class="service-card reveal delay-4">
             <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=900&q=80');">
               <div class="service-image-overlay">
@@ -1646,7 +1680,7 @@
             </div>
           </div>
 
-          <!-- Custom Solutions (fills the grid nicely) -->
+          <!-- Custom Solutions -->
           <div class="service-card custom reveal delay-4">
             <div class="service-body">
               <div class="custom-icon"><i class="fas fa-lightbulb" aria-hidden="true"></i></div>
@@ -1661,10 +1695,9 @@
         </div>
       </div>
 
-      <!-- ================= WHY US TAB (PROFESSIONAL REBUILD) ================= -->
+      <!-- ================= WHY US TAB ================= -->
       <div id="why-us" class="tab-content">
 
-        <!-- ===== HERO HEADER ===== -->
         <div class="why-header reveal">
           <div class="eyebrow">
             <i class="fas fa-award" aria-hidden="true"></i>
@@ -1674,7 +1707,6 @@
           <p>We're not just another installer. We're your neighbours — a certified local team that answers the phone, shows up on time, and stands behind every cable and code we deliver.</p>
         </div>
 
-        <!-- ===== STATS STRIP ===== -->
         <div class="why-stats">
           <div class="reveal wd-1">
             <div class="why-stat">
@@ -1706,7 +1738,6 @@
           </div>
         </div>
 
-        <!-- ===== FEATURE GRID ===== -->
         <div class="why-grid">
 
           <div class="reveal wd-1">
@@ -1765,7 +1796,6 @@
 
         </div>
 
-        <!-- ===== PROCESS TIMELINE ===== -->
         <div class="why-process reveal">
           <div class="process-head">
             <h3>How We Work</h3>
@@ -1801,7 +1831,6 @@
           </div>
         </div>
 
-        <!-- ===== COMPARISON ===== -->
         <div class="why-compare">
 
           <div class="compare-col us reveal">
@@ -1839,7 +1868,6 @@
 
         </div>
 
-        <!-- ===== TRUST BADGES ===== -->
         <div class="why-trust reveal">
           <h3>Trusted &amp; Backed By</h3>
           <p>Standards and partners that keep our work reliable, safe, and future-proof.</p>
@@ -1863,7 +1891,6 @@
           </div>
         </div>
 
-        <!-- ===== GUARANTEE / CTA ===== -->
         <div class="why-guarantee reveal">
           <h2>Our Promise to You</h2>
           <p>No pressure, no hidden costs, and no cut corners — just honest work from a team that lives in the same community you do.</p>
@@ -1911,10 +1938,40 @@
         <div class="section-header reveal">
           <span class="eyebrow">Trusted By Many</span>
           <h2>Our Valued Clients</h2>
-          <p>Businesses and institutions across Bara trust Sajilo Digital Communication for reliable security and networking.</p>
+          <p>Businesses and institutions across Bara trust Sajilo Digital Communication for reliable security, networking, and web design.</p>
         </div>
 
         <div class="clients-grid">
+
+          <!-- ===== BT Suppliers — Website We Built ===== -->
+          <a href="https://btsuppliers.com.np/" target="_blank" rel="noopener" class="client-card website has-badge reveal">
+            <span class="website-badge">
+              <i class="fas fa-laptop-code" aria-hidden="true"></i> Website We Built
+            </span>
+            <div class="client-header">
+              <div class="client-avatar"><i class="fas fa-globe" aria-hidden="true"></i></div>
+              <div class="client-info">
+                <h3>BT Suppliers</h3>
+                <div class="client-location">
+                  <i class="fas fa-link" aria-hidden="true"></i>
+                  btsuppliers.com.np
+                </div>
+              </div>
+            </div>
+            <div class="client-services">
+              <span class="client-tag web">
+                <i class="fas fa-laptop-code" aria-hidden="true"></i>Web Designing
+              </span>
+              <span class="client-tag green">Development</span>
+              <span class="client-tag">Responsive Design</span>
+              <span class="client-tag green">SEO Setup</span>
+            </div>
+            <span class="visit-link">
+              Visit Live Website <i class="fas fa-arrow-right" aria-hidden="true"></i>
+            </span>
+          </a>
+
+          <!-- ===== Anmol Sweets ===== -->
           <div class="client-card reveal">
             <div class="client-header">
               <div class="client-avatar"><i class="fas fa-store" aria-hidden="true"></i></div>
@@ -1931,6 +1988,7 @@
             </div>
           </div>
 
+          <!-- ===== Binod Line Hotel ===== -->
           <div class="client-card reveal delay-1">
             <div class="client-header">
               <div class="client-avatar"><i class="fas fa-hotel" aria-hidden="true"></i></div>
@@ -1945,6 +2003,7 @@
             </div>
           </div>
 
+          <!-- ===== Ghimire General & Dairy ===== -->
           <div class="client-card has-badge reveal delay-2">
             <span class="pos-badge"><i class="fas fa-store-alt" aria-hidden="true"></i> Point of Sale</span>
             <div class="client-header">
@@ -1965,6 +2024,7 @@
               </span>
             </div>
           </div>
+
         </div>
 
         <p style="margin-top: 35px; font-style: italic; text-align: center;" class="reveal">...and many more local businesses, homes, and offices across the region.</p>
@@ -2271,7 +2331,7 @@
     }
 
     // ============================================================
-    // COUNTERS (works for .stat-number and .ws-number)
+    // COUNTERS
     // ============================================================
     function runCounters() {
       const counters = document.querySelectorAll('.stat-number, .ws-number');

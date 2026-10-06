@@ -1,0 +1,51 @@
+    .client-tag.web {
+      background: linear-gradient(135deg, rgba(0, 168, 255, 0.15), rgba(0, 184, 148, 0.15));
+      color: var(--primary);
+      border: 1px solid rgba(0, 168, 255, 0.35);
+    }
+    .client-tag.web i { margin-right: 4px; font-size: 0.7rem; }
+
+    /* Website client card (clickable showcase) */
+    .client-card.website {
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+    }
+    .client-card.website::before {
+      background: linear-gradient(180deg, var(--accent), #f9b93b, var(--primary));
+    }
+    .client-card.website .client-avatar {
+      background: linear-gradient(135deg, var(--accent), #f9b93b);
+      color: var(--text-dark);
+    }
+    .client-card.website .visit-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 4px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--primary);
+      transition: var(--transition);
+    }
+    .client-card.website:hover .visit-link { color: var(--primary-dark); gap: 12px; }
+    .client-card.website .visit-link i { font-size: 0.72rem; }
+
+    .website-badge {
+      position: absolute;
+      top: 14px; right: 14px;
+      background: linear-gradient(135deg, var(--accent), #f9b93b);
+      color: var(--text-dark);
+      font-size: 0.63rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      padding: 5px 11px;
+      border-radius: 50px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      box-shadow: 0 3px 10px rgba(253, 203, 110, 0.45);
+      text-transform: uppercase;
+      z-index: 2;
+    }
+    .website-badge i { font-size: 0.68rem; }
