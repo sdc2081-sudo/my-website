@@ -1,2600 +1,829 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sajilo Digital Communication | CCTV, Networking & Security in Bara, Nepal</title>
-  <meta name="description" content="Sajilo Digital Communication provides CCTV installation, internal, external, short-range networking & web designing in Jeetpur-Simara, Bara, Nepal. Call +977 9802596081.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sajilo Digital Communication | CCTV, Networking & Security in Bara, Nepal</title>
+<meta name="description" content="CCTV installation, internal, external and short-range networking, and web design in Jeetpur-Simara, Bara, Nepal. Free site survey, same-day visits. Call +977 9802596081.">
+<meta name="theme-color" content="#001848">
 
-  <link rel="icon" type="image/jpeg" href="logo1.jpeg">
+<meta property="og:title" content="Sajilo Digital Communication | CCTV, Networking & Security">
+<meta property="og:description" content="Bara's trusted partner for CCTV, networking and security systems. Free site survey, same-day visits.">
+<meta property="og:image" content="images/crew-1280.webp">
+<meta property="og:url" content="https://sajilodigitalcommunication.com.np/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://sajilodigitalcommunication.com.np/">
 
-  <meta property="og:title" content="Sajilo Digital Communication | CCTV, Networking & Security">
-  <meta property="og:description" content="Bara's trusted partner for CCTV, networking, and security systems.">
-  <meta property="og:image" content="https://yourdomain.com/logo1.jpeg">
-  <meta property="og:url" content="https://yourdomain.com/">
-  <meta property="og:type" content="website">
-  <link rel="canonical" href="https://yourdomain.com/">
+<link rel="icon" type="image/png" href="favicon-64.png">
 
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Khand:wght@500;600&family=Public+Sans:opsz,wght@14..32,400;14..32,500;14..32,600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Sajilo Digital Communication",
-    "description": "CCTV installation, networking and web designing services in Bara, Nepal.",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Jeetpur-Simara-7, Jeetpur Tedha Road",
-      "addressLocality": "Jeetpur-Simara",
-      "addressRegion": "Bara",
-      "addressCountry": "NP"
-    },
-    "geo": { "@type": "GeoCoordinates", "latitude": 27.150722, "longitude": 84.968472 },
-    "telephone": "+9779802596081",
-    "email": "sdc2081@gmail.com",
-    "url": "https://yourdomain.com/",
-    "openingHours": "Mo-Su 00:00-23:59",
-    "priceRange": "$$"
-  }
-  </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Sajilo Digital Communication",
+  "description": "CCTV installation, networking and web design in Bara, Nepal.",
+  "address": { "@type": "PostalAddress", "streetAddress": "Jeetpur-Simara-7, Jeetpur Tedha Road", "addressLocality": "Jeetpur-Simara", "addressRegion": "Bara", "addressCountry": "NP" },
+  "geo": { "@type": "GeoCoordinates", "latitude": 27.150722, "longitude": 84.968472 },
+  "telephone": "+9779802596081",
+  "email": "sdc2081@gmail.com",
+  "url": "https://sajilodigitalcommunication.com.np/",
+  "openingHours": "Mo-Su 00:00-23:59",
+  "priceRange": "$$",
+  "areaServed": ["Jeetpur-Simara Sub-Metropolitan City", "Parsagadhi Municipality", "Sakhuwaparsauni Rural Municipality"]
+}
+</script>
 
-  <style>
-    :root {
-      --primary: #00A8FF;
-      --primary-dark: #0097e6;
-      --secondary: #00B894;
-      --accent: #FDCB6E;
-      --bg-light: #F4F9F9;
-      --bg-white: #FFFFFF;
-      --text-dark: #2C3E50;
-      --text-body: #4A5568;
-      --shadow-sm: 0 2px 8px rgba(0, 168, 255, 0.05);
-      --shadow: 0 4px 20px rgba(0, 168, 255, 0.08);
-      --shadow-hover: 0 10px 30px rgba(0, 168, 255, 0.15);
-      --shadow-lg: 0 20px 45px rgba(0, 168, 255, 0.18);
-      --radius: 16px;
-      --radius-sm: 12px;
-      --transition: all 0.3s ease;
-      --transition-slow: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
-      --success: #00B894;
-      --danger: #E17055;
-    }
-
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      color: var(--text-body);
-      background: var(--bg-light);
-      line-height: 1.6;
-      display: flex;
-      flex-direction: column;
-      min-height: 100vh;
-      overflow-x: hidden;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    h1, h2, h3, h4 { font-family: 'Poppins', sans-serif; color: var(--text-dark); line-height: 1.3; letter-spacing: -0.015em; }
-    a { text-decoration: none; color: inherit; }
-    ul { list-style: none; }
-
-    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-
-    /* ============================================================
-       PAGE LOADER
-       ============================================================ */
-    .page-loader {
-      position: fixed; inset: 0; z-index: 9999;
-      background: var(--bg-white);
-      display: flex; align-items: center; justify-content: center;
-      flex-direction: column; gap: 20px;
-      transition: opacity 0.5s ease, visibility 0.5s ease;
-    }
-    .page-loader.hidden { opacity: 0; visibility: hidden; }
-    .loader-ring {
-      width: 60px; height: 60px;
-      border: 4px solid rgba(0, 168, 255, 0.15);
-      border-top-color: var(--primary);
-      border-radius: 50%;
-      animation: spin 0.9s linear infinite;
-    }
-    .loader-text {
-      font-family: 'Poppins', sans-serif; font-weight: 600;
-      color: var(--text-dark); font-size: 0.9rem; letter-spacing: 0.5px;
-    }
-    @keyframes spin { to { transform: rotate(360deg); } }
-
-    /* ============================================================
-       SCROLL REVEAL
-       ============================================================ */
-    .reveal {
-      opacity: 0;
-      transform: translateY(40px);
-      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
-                  transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .reveal.revealed { opacity: 1; transform: translateY(0); }
-    .reveal.delay-1 { transition-delay: 0.1s; }
-    .reveal.delay-2 { transition-delay: 0.2s; }
-    .reveal.delay-3 { transition-delay: 0.3s; }
-    .reveal.delay-4 { transition-delay: 0.4s; }
-
-    /* ============================================================
-       BUTTONS
-       ============================================================ */
-    .btn {
-      display: inline-block;
-      padding: 12px 28px;
-      border-radius: 50px;
-      font-weight: 600;
-      font-size: 1rem;
-      cursor: pointer;
-      transition: var(--transition);
-      border: 2px solid transparent;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-      font-family: inherit;
-    }
-    .btn::after {
-      content: '';
-      position: absolute; top: 0; left: -100%;
-      width: 100%; height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.35), transparent);
-      transition: left 0.6s ease;
-    }
-    .btn:hover::after { left: 100%; }
-
-    .btn-primary { background: var(--primary); color: var(--bg-white); box-shadow: 0 4px 15px rgba(0, 168, 255, 0.3); }
-    .btn-primary:hover { background: var(--primary-dark); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0, 168, 255, 0.4); }
-    .btn-accent { background: var(--accent); color: var(--text-dark); box-shadow: 0 4px 15px rgba(253, 203, 110, 0.4); }
-    .btn-accent:hover { background: #f9b93b; transform: translateY(-2px); }
-    .btn-outline { background: transparent; color: var(--text-dark); border: 2px solid var(--text-dark); }
-    .btn-outline:hover { background: var(--text-dark); color: var(--bg-white); transform: translateY(-2px); }
-
-    /* ============================================================
-       HEADER
-       ============================================================ */
-    .header {
-      position: sticky; top: 0; z-index: 1000;
-      background: rgba(255, 255, 255, 0.85);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      box-shadow: 0 2px 15px rgba(0, 0, 0, 0.04);
-      padding: 10px 0;
-      transition: var(--transition);
-    }
-    .header.scrolled { padding: 6px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
-    .nav-container {
-      display: flex; align-items: center; justify-content: space-between;
-      gap: 20px; flex-wrap: nowrap;
-    }
-    .logo { display: flex; align-items: center; gap: 10px; flex-shrink: 0; max-width: 340px; }
-    .logo img { height: 48px; width: auto; display: block; flex-shrink: 0; transition: var(--transition); }
-    .logo:hover img { transform: rotate(-5deg) scale(1.05); }
-    .logo-text { display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
-    .logo-text .company-name {
-      font-family: 'Poppins', sans-serif; font-size: 0.98rem; font-weight: 700;
-      color: var(--text-dark); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-    }
-    .logo-text .company-tagline {
-      font-size: 0.62rem; color: var(--primary); font-weight: 500;
-      letter-spacing: 0.3px; text-transform: uppercase;
-      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-    }
-    .nav-links {
-      display: flex; gap: 4px; align-items: center;
-      background: var(--bg-light); padding: 5px; border-radius: 50px;
-      overflow-x: auto; white-space: nowrap; flex-shrink: 1; min-width: 0;
-    }
-    .nav-links::-webkit-scrollbar { display: none; }
-    .nav-links li { flex-shrink: 0; }
-    .nav-links li a {
-      font-weight: 500; font-size: 0.88rem; color: var(--text-body);
-      transition: var(--transition); padding: 8px 15px;
-      border-radius: 50px; display: block;
-    }
-    .nav-links li a:hover { color: var(--primary); background: rgba(0, 168, 255, 0.08); }
-    .nav-links li a.active { background: var(--primary); color: var(--bg-white); box-shadow: 0 2px 10px rgba(0, 168, 255, 0.2); }
-
-    /* ============================================================
-       TAB SYSTEM
-       ============================================================ */
-    .main-content { flex: 1; padding: 40px 0 80px; }
-    .tab-content { display: none; }
-    .tab-content.active { display: block; animation: fadeIn 0.5s cubic-bezier(0.22, 1, 0.36, 1); }
-    @keyframes fadeIn { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
-
-    /* ============================================================
-       ANIMATED HERO
-       ============================================================ */
-    .hero {
-      position: relative;
-      min-height: 72vh;
-      display: flex; align-items: center;
-      padding: 70px 50px;
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-      margin-bottom: 30px;
-      overflow: hidden;
-      color: var(--bg-white);
-      isolation: isolate;
-    }
-    .hero-bg {
-      position: absolute; inset: 0;
-      background: url('Homepage.jpg') center/cover no-repeat;
-      z-index: -3;
-      animation: kenburns 20s ease-in-out infinite alternate;
-    }
-    @keyframes kenburns {
-      from { transform: scale(1) translate(0, 0); }
-      to { transform: scale(1.12) translate(-1%, -1%); }
-    }
-    .hero-overlay {
-      position: absolute; inset: 0; z-index: -2;
-      background: linear-gradient(135deg, rgba(20, 33, 61, 0.88) 0%, rgba(44, 62, 80, 0.72) 50%, rgba(0, 100, 148, 0.68) 100%);
-    }
-    .hero-orb {
-      position: absolute; border-radius: 50%;
-      filter: blur(60px); opacity: 0.5;
-      z-index: -1; pointer-events: none;
-    }
-    .orb-1 { width: 320px; height: 320px; background: var(--primary); top: -60px; left: -60px; animation: float1 12s ease-in-out infinite; }
-    .orb-2 { width: 260px; height: 260px; background: var(--secondary); bottom: -50px; right: 10%; animation: float2 15s ease-in-out infinite; }
-    .orb-3 { width: 200px; height: 200px; background: var(--accent); top: 30%; right: -50px; animation: float1 18s ease-in-out infinite reverse; opacity: 0.35; }
-    @keyframes float1 { 0%, 100% { transform: translate(0, 0) scale(1); } 50% { transform: translate(40px, -30px) scale(1.1); } }
-    @keyframes float2 { 0%, 100% { transform: translate(0, 0) scale(1); } 50% { transform: translate(-50px, 30px) scale(1.15); } }
-
-    .hero-content { max-width: 780px; position: relative; z-index: 2; }
-
-    .hero-badge {
-      display: inline-flex; align-items: center; gap: 8px;
-      background: rgba(255, 255, 255, 0.15);
-      backdrop-filter: blur(8px);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      padding: 7px 16px; border-radius: 50px;
-      font-size: 0.82rem; font-weight: 600; color: #fff;
-      margin-bottom: 22px;
-      animation: badgePulse 3s ease-in-out infinite;
-    }
-    .hero-badge i { color: var(--accent); }
-    @keyframes badgePulse {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(253, 203, 110, 0.5); }
-      50% { box-shadow: 0 0 0 12px rgba(253, 203, 110, 0); }
-    }
-
-    .hero h1 {
-      font-size: clamp(2.2rem, 5vw, 3.8rem);
-      color: var(--bg-white);
-      margin-bottom: 22px;
-      line-height: 1.15;
-    }
-    .gradient-text {
-      background: linear-gradient(90deg, #00A8FF, #00B894, #FDCB6E, #00A8FF);
-      background-size: 300% 100%;
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
-      animation: gradientShift 6s ease infinite;
-      display: inline-block;
-    }
-    @keyframes gradientShift {
-      0%, 100% { background-position: 0% 50%; }
-      50% { background-position: 100% 50%; }
-    }
-    .typed-line { display: block; min-height: 1.15em; }
-    .typed-text {
-      color: var(--accent);
-      border-right: 3px solid var(--accent);
-      padding-right: 4px;
-      animation: caretBlink 1s step-end infinite;
-    }
-    @keyframes caretBlink { 50% { border-color: transparent; } }
-
-    .hero p {
-      font-size: 1.12rem; margin-bottom: 32px;
-      opacity: 0.95; max-width: 640px; color: #E2E8F0;
-    }
-    .hero-buttons { display: flex; flex-wrap: wrap; gap: 15px; margin-bottom: 32px; }
-
-    .hero-features {
-      display: flex; flex-wrap: wrap; gap: 22px;
-      font-size: 0.88rem; color: #E2E8F0;
-    }
-    .hero-features .hf { display: flex; align-items: center; gap: 8px; }
-    .hero-features .hf i { color: var(--secondary); }
-    .hero-features .hf:hover { transform: translateY(-2px); transition: var(--transition); }
-
-    /* ============================================================
-       STATS (HOME, 2 items)
-       ============================================================ */
-    .stats-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 25px;
-      margin: 40px auto;
-      max-width: 720px;
-    }
-    .stat-item {
-      background: var(--bg-white); padding: 32px 22px; border-radius: var(--radius);
-      text-align: center; box-shadow: var(--shadow);
-      border: 1px solid rgba(0, 168, 255, 0.05); transition: var(--transition);
-      position: relative; overflow: hidden;
-    }
-    .stat-item::before {
-      content: ''; position: absolute; top: 0; left: 0;
-      width: 100%; height: 3px;
-      background: linear-gradient(90deg, var(--primary), var(--secondary));
-      transform: scaleX(0); transform-origin: left;
-      transition: transform 0.4s ease;
-    }
-    .stat-item:hover::before { transform: scaleX(1); }
-    .stat-item:hover { transform: translateY(-5px); box-shadow: var(--shadow-hover); }
-    .stat-number {
-      font-family: 'Poppins', sans-serif; font-size: 2.4rem; font-weight: 700;
-      color: var(--primary); line-height: 1.1; margin-bottom: 8px;
-    }
-    .stat-number.stat-text { font-size: 1.9rem; color: var(--secondary); }
-    .stat-label { font-size: 0.95rem; color: var(--text-body); font-weight: 500; }
-
-    /* ============================================================
-       SERVICES
-       ============================================================ */
-    .services-grid {
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;
-    }
-    .service-card {
-      background: var(--bg-white); border-radius: var(--radius);
-      box-shadow: var(--shadow); transition: var(--transition);
-      border: 1px solid rgba(0, 168, 255, 0.05);
-      overflow: hidden;
-      display: flex; flex-direction: column;
-    }
-    .service-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-hover); }
-    .service-image {
-      height: 200px;
-      background-size: cover; background-position: center;
-      position: relative; overflow: hidden;
-      transition: transform 0.6s ease;
-    }
-    .service-image::before {
-      content: ''; position: absolute; inset: 0;
-      background: linear-gradient(180deg, rgba(20,33,61,0.15) 0%, rgba(20,33,61,0.78) 100%);
-      z-index: 1;
-    }
-    .service-card:hover .service-image { transform: scale(1.06); }
-    .service-image-overlay {
-      position: absolute; bottom: 16px; left: 22px; z-index: 2;
-      display: flex; align-items: center; gap: 12px;
-    }
-    .service-image-overlay .icon-wrap {
-      width: 48px; height: 48px; border-radius: 12px;
-      display: flex; align-items: center; justify-content: center;
-      background: rgba(255,255,255,0.95);
-      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
-      font-size: 1.25rem; color: var(--primary);
-      transition: var(--transition);
-    }
-    .service-card:hover .service-image-overlay .icon-wrap {
-      transform: rotate(-8deg) scale(1.08);
-      color: var(--secondary);
-    }
-    .service-image-overlay .img-tag {
-      color: #fff; font-size: 0.7rem; font-weight: 700;
-      letter-spacing: 1.2px; text-transform: uppercase;
-      text-shadow: 0 1px 4px rgba(0,0,0,0.4);
-    }
-    .service-body { padding: 26px 26px 28px; flex: 1; display: flex; flex-direction: column; }
-    .service-body h3 { font-size: 1.2rem; margin-bottom: 10px; }
-    .service-body p { margin-bottom: 16px; font-size: 0.92rem; }
-    .service-body ul { margin-bottom: 20px; flex: 1; }
-    .service-body ul li {
-      margin-bottom: 7px; font-size: 0.88rem;
-      display: flex; align-items: flex-start; gap: 8px;
-    }
-    .service-body ul li i { font-size: 0.85rem; color: var(--secondary); margin-top: 4px; flex-shrink: 0; }
-
-    /* Custom solutions card */
-    .service-card.custom {
-      background: linear-gradient(160deg, var(--text-dark) 0%, #1a2a44 100%);
-      border: none;
-      position: relative;
-      overflow: hidden;
-    }
-    .service-card.custom::before {
-      content: '';
-      position: absolute; inset: 0;
-      background:
-        radial-gradient(circle at 20% 20%, rgba(0, 168, 255, 0.3), transparent 55%),
-        radial-gradient(circle at 80% 80%, rgba(0, 184, 148, 0.3), transparent 55%);
-      opacity: 0.9;
-    }
-    .service-card.custom .service-body {
-      position: relative;
-      z-index: 1;
-      justify-content: center;
-      align-items: flex-start;
-      padding: 40px 30px;
-      min-height: 100%;
-    }
-    .service-card.custom .custom-icon {
-      width: 56px; height: 56px;
-      border-radius: 14px;
-      display: flex; align-items: center; justify-content: center;
-      background: rgba(255, 255, 255, 0.1);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      color: var(--accent);
-      font-size: 1.4rem;
-      margin-bottom: 20px;
-    }
-    .service-card.custom h3 { color: #fff; font-size: 1.3rem; margin-bottom: 12px; }
-    .service-card.custom p { color: #CBD5E0; font-size: 0.95rem; margin-bottom: 24px; }
-    .service-card.custom .btn-accent { font-size: 0.92rem; padding: 11px 24px; }
-
-    /* ============================================================
-       WHY US TAB — PROFESSIONAL REBUILD
-       ============================================================ */
-
-    .why-header {
-      position: relative;
-      padding: 55px 40px 50px;
-      border-radius: var(--radius);
-      background: linear-gradient(135deg, #0d1b2a 0%, #1a2a44 55%, #16324a 100%);
-      overflow: hidden;
-      margin-bottom: 50px;
-      text-align: center;
-    }
-    .why-header::before {
-      content: '';
-      position: absolute; inset: 0;
-      background:
-        radial-gradient(circle at 15% 20%, rgba(0, 168, 255, 0.28), transparent 45%),
-        radial-gradient(circle at 85% 80%, rgba(0, 184, 148, 0.24), transparent 45%);
-      background-size: 200% 200%;
-      animation: gradientShift 14s ease infinite;
-      pointer-events: none;
-    }
-    .why-header > * { position: relative; z-index: 1; }
-    .why-header .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.72rem;
-      font-weight: 700;
-      color: var(--accent);
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      padding: 6px 16px;
-      border-radius: 50px;
-      background: rgba(253, 203, 110, 0.1);
-      border: 1px solid rgba(253, 203, 110, 0.28);
-      margin-bottom: 20px;
-    }
-    .why-header .eyebrow i { font-size: 0.85rem; }
-    .why-header h2 {
-      color: #fff;
-      font-size: clamp(1.9rem, 3.6vw, 2.7rem);
-      margin-bottom: 14px;
-      line-height: 1.2;
-    }
-    .why-header h2 .highlight {
-      background: linear-gradient(90deg, var(--primary), var(--secondary));
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    .why-header p {
-      color: #CBD5E0;
-      max-width: 640px;
-      margin: 0 auto;
-      font-size: 1rem;
-      line-height: 1.7;
-    }
-
-    .why-stats {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
-      margin-bottom: 55px;
-    }
-    .why-stat {
-      background: var(--bg-white);
-      border-radius: var(--radius);
-      padding: 32px 22px;
-      text-align: center;
-      box-shadow: var(--shadow);
-      border: 1px solid rgba(0, 168, 255, 0.05);
-      position: relative;
-      overflow: hidden;
-      transition: var(--transition);
-    }
-    .why-stat::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0;
-      width: 100%; height: 3px;
-      background: linear-gradient(90deg, var(--primary), var(--secondary));
-      transform: scaleX(0);
-      transform-origin: left;
-      transition: transform 0.45s ease;
-    }
-    .why-stat:hover::before { transform: scaleX(1); }
-    .why-stat:hover {
-      transform: translateY(-6px);
-      box-shadow: var(--shadow-hover);
-      border-color: rgba(0, 168, 255, 0.15);
-    }
-    .ws-icon {
-      width: 56px; height: 56px;
-      margin: 0 auto 16px;
-      border-radius: 16px;
-      display: flex; align-items: center; justify-content: center;
-      background: linear-gradient(135deg, rgba(0, 168, 255, 0.12), rgba(0, 184, 148, 0.12));
-      color: var(--primary);
-      font-size: 1.35rem;
-      transition: var(--transition);
-    }
-    .why-stat:hover .ws-icon {
-      transform: rotate(-8deg) scale(1.08);
-      background: linear-gradient(135deg, var(--primary), var(--secondary));
-      color: #fff;
-      box-shadow: 0 8px 20px rgba(0, 168, 255, 0.3);
-    }
-    .ws-number {
-      font-family: 'Poppins', sans-serif;
-      font-size: 2.1rem;
-      font-weight: 700;
-      color: var(--text-dark);
-      line-height: 1.1;
-      margin-bottom: 6px;
-      letter-spacing: -0.02em;
-    }
-    .ws-label {
-      font-size: 0.82rem;
-      color: var(--text-body);
-      font-weight: 500;
-      letter-spacing: 0.2px;
-    }
-
-    .why-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-      margin-bottom: 60px;
-    }
-    .why-card {
-      background: var(--bg-white);
-      border-radius: var(--radius);
-      padding: 34px 28px 30px;
-      box-shadow: var(--shadow);
-      border: 1px solid rgba(0, 168, 255, 0.05);
-      position: relative;
-      overflow: hidden;
-      transition: var(--transition-slow);
-      height: 100%;
-    }
-    .why-card::after {
-      content: '';
-      position: absolute;
-      bottom: 0; left: 0; right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, var(--primary), var(--secondary));
-      transform: scaleX(0);
-      transform-origin: left;
-      transition: transform 0.5s ease;
-    }
-    .why-card:hover::after { transform: scaleX(1); }
-    .why-card:hover {
-      transform: translateY(-6px);
-      box-shadow: var(--shadow-hover);
-      border-color: rgba(0, 168, 255, 0.18);
-    }
-    .card-index {
-      position: absolute;
-      top: 20px; right: 24px;
-      font-family: 'Poppins', sans-serif;
-      font-size: 2.6rem;
-      font-weight: 700;
-      color: rgba(0, 168, 255, 0.07);
-      line-height: 1;
-      transition: var(--transition);
-      user-select: none;
-    }
-    .why-card:hover .card-index { color: rgba(0, 168, 255, 0.16); }
-    .why-icon {
-      width: 58px; height: 58px;
-      border-radius: 16px;
-      display: flex; align-items: center; justify-content: center;
-      background: linear-gradient(135deg, rgba(0, 168, 255, 0.1), rgba(0, 184, 148, 0.1));
-      color: var(--primary);
-      font-size: 1.5rem;
-      margin-bottom: 20px;
-      transition: var(--transition);
-    }
-    .why-card:hover .why-icon {
-      transform: rotate(-8deg) scale(1.08);
-      background: linear-gradient(135deg, var(--primary), var(--secondary));
-      color: #fff;
-      box-shadow: 0 8px 20px rgba(0, 168, 255, 0.3);
-    }
-    .why-card h3 {
-      font-size: 1.12rem;
-      margin-bottom: 10px;
-      letter-spacing: -0.01em;
-    }
-    .why-card p {
-      font-size: 0.92rem;
-      line-height: 1.65;
-      color: var(--text-body);
-    }
-
-    .why-process {
-      background: var(--bg-white);
-      border-radius: var(--radius);
-      padding: 48px 42px;
-      box-shadow: var(--shadow);
-      border: 1px solid rgba(0, 168, 255, 0.05);
-      margin-bottom: 60px;
-      position: relative;
-      overflow: hidden;
-    }
-    .why-process::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0;
-      width: 5px; height: 100%;
-      background: linear-gradient(180deg, var(--primary), var(--secondary), var(--accent));
-    }
-    .process-head {
-      text-align: center;
-      margin-bottom: 42px;
-    }
-    .process-head h3 {
-      font-size: 1.7rem;
-      margin-bottom: 8px;
-    }
-    .process-head p {
-      color: var(--text-body);
-      font-size: 0.95rem;
-    }
-    .process-steps {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 22px;
-      position: relative;
-    }
-    .process-track {
-      position: absolute;
-      top: 30px;
-      left: 12%;
-      right: 12%;
-      height: 2px;
-      background: linear-gradient(90deg, rgba(0,168,255,0.3), rgba(0,184,148,0.3), rgba(253,203,110,0.3));
-      z-index: 0;
-    }
-    .process-step {
-      text-align: center;
-      position: relative;
-      z-index: 1;
-    }
-    .step-num {
-      width: 62px; height: 62px;
-      border-radius: 50%;
-      margin: 0 auto 18px;
-      display: flex; align-items: center; justify-content: center;
-      font-family: 'Poppins', sans-serif;
-      font-weight: 700;
-      font-size: 1.15rem;
-      color: #fff;
-      background: linear-gradient(135deg, var(--primary), var(--secondary));
-      box-shadow: 0 8px 22px rgba(0, 168, 255, 0.28);
-      border: 4px solid var(--bg-white);
-      transition: var(--transition);
-    }
-    .process-step:hover .step-num {
-      transform: scale(1.1) rotate(-6deg);
-      box-shadow: 0 12px 28px rgba(0, 168, 255, 0.4);
-    }
-    .process-step h4 {
-      font-size: 1rem;
-      margin-bottom: 8px;
-    }
-    .process-step p {
-      font-size: 0.86rem;
-      color: var(--text-body);
-      line-height: 1.6;
-    }
-
-    .why-compare {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 24px;
-      margin-bottom: 60px;
-    }
-    .compare-col {
-      background: var(--bg-white);
-      border-radius: var(--radius);
-      padding: 38px 34px;
-      box-shadow: var(--shadow);
-      border: 1px solid rgba(0, 168, 255, 0.05);
-      transition: var(--transition);
-      position: relative;
-    }
-    .compare-col.us {
-      border: 2px solid rgba(0, 184, 148, 0.35);
-      background: linear-gradient(180deg, rgba(0, 184, 148, 0.035) 0%, var(--bg-white) 60%);
-      box-shadow: 0 12px 35px rgba(0, 184, 148, 0.12);
-    }
-    .compare-col.us:hover {
-      box-shadow: 0 18px 45px rgba(0, 184, 148, 0.18);
-      transform: translateY(-4px);
-    }
-    .compare-col.them:hover { transform: translateY(-4px); }
-    .compare-col h3 {
-      font-size: 1.3rem;
-      margin-bottom: 6px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-    .compare-col.us h3 i { color: var(--secondary); font-size: 1.15rem; }
-    .compare-col.them h3 i { color: #94a3b8; font-size: 1.15rem; }
-    .us-badge {
-      font-size: 0.66rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.9px;
-      color: #fff;
-      background: linear-gradient(135deg, var(--secondary), #009e7f);
-      padding: 5px 11px;
-      border-radius: 50px;
-      margin-left: auto;
-      box-shadow: 0 3px 10px rgba(0, 184, 148, 0.3);
-    }
-    .compare-sub {
-      font-size: 0.86rem;
-      color: var(--text-body);
-      margin-bottom: 22px;
-    }
-    .compare-col ul {
-      display: flex;
-      flex-direction: column;
-      gap: 13px;
-    }
-    .compare-col li {
-      display: flex;
-      align-items: flex-start;
-      gap: 11px;
-      font-size: 0.93rem;
-      line-height: 1.55;
-      color: var(--text-body);
-    }
-    .compare-col li i {
-      flex-shrink: 0;
-      margin-top: 4px;
-      font-size: 0.85rem;
-    }
-    .compare-col.us li i { color: var(--secondary); }
-    .compare-col.them li i { color: #cbd5e1; }
-
-    .why-trust {
-      background: var(--bg-white);
-      border-radius: var(--radius);
-      padding: 40px 30px;
-      box-shadow: var(--shadow);
-      border: 1px solid rgba(0, 168, 255, 0.05);
-      margin-bottom: 60px;
-      text-align: center;
-    }
-    .why-trust h3 {
-      font-size: 1.15rem;
-      margin-bottom: 8px;
-      letter-spacing: 0.2px;
-    }
-    .why-trust > p {
-      color: var(--text-body);
-      font-size: 0.9rem;
-      margin-bottom: 28px;
-    }
-    .trust-badges {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
-    }
-    .trust-badge {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 10px;
-      padding: 22px 16px;
-      border-radius: var(--radius-sm);
-      background: var(--bg-light);
-      border: 1px solid rgba(0, 168, 255, 0.06);
-      transition: var(--transition);
-    }
-    .trust-badge:hover {
-      transform: translateY(-4px);
-      background: var(--bg-white);
-      border-color: rgba(0, 168, 255, 0.2);
-      box-shadow: var(--shadow);
-    }
-    .trust-badge i {
-      font-size: 1.6rem;
-      color: var(--primary);
-      transition: var(--transition);
-    }
-    .trust-badge:hover i { color: var(--secondary); transform: scale(1.12); }
-    .trust-badge span {
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--text-dark);
-      text-align: center;
-      line-height: 1.35;
-    }
-
-    .why-guarantee {
-      padding: 55px 40px;
-      border-radius: var(--radius);
-      background: linear-gradient(135deg, var(--text-dark), #1a2a44);
-      color: #fff;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-    .why-guarantee::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background:
-        radial-gradient(circle at 20% 20%, rgba(0, 168, 255, 0.28), transparent 50%),
-        radial-gradient(circle at 80% 80%, rgba(0, 184, 148, 0.26), transparent 50%);
-      background-size: 200% 200%;
-      animation: gradientShift 12s ease infinite;
-    }
-    .why-guarantee > * { position: relative; z-index: 1; }
-    .why-guarantee h2 {
-      color: #fff;
-      font-size: 1.9rem;
-      margin-bottom: 14px;
-    }
-    .why-guarantee p {
-      color: #CBD5E0;
-      max-width: 620px;
-      margin: 0 auto 30px;
-      font-size: 1rem;
-    }
-    .guarantee-chips {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px;
-      margin-bottom: 34px;
-    }
-    .g-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 10px 20px;
-      border-radius: 50px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      font-size: 0.86rem;
-      font-weight: 500;
-      color: #fff;
-      backdrop-filter: blur(6px);
-      transition: var(--transition);
-    }
-    .g-chip:hover {
-      background: rgba(255, 255, 255, 0.15);
-      transform: translateY(-2px);
-      border-color: rgba(255, 255, 255, 0.3);
-    }
-    .g-chip i { color: var(--secondary); }
-    .why-guarantee .cta-buttons {
-      display: flex;
-      gap: 15px;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-
-    .wd-1 { transition-delay: 0.05s; }
-    .wd-2 { transition-delay: 0.12s; }
-    .wd-3 { transition-delay: 0.19s; }
-    .wd-4 { transition-delay: 0.26s; }
-
-    /* ============================================================
-       ABOUT / CONTACT
-       ============================================================ */
-    .about-grid, .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
-    .about-text h2 { font-size: 2rem; margin-bottom: 20px; }
-    .about-text p { margin-bottom: 18px; }
-    .about-image img {
-      width: 100%; border-radius: var(--radius); box-shadow: var(--shadow);
-      object-fit: cover; height: 400px;
-      transition: transform 0.6s ease;
-    }
-    .about-image { overflow: hidden; border-radius: var(--radius); }
-    .about-image:hover img { transform: scale(1.05); }
-
-    .contact-form, .contact-info {
-      background: var(--bg-white); padding: 40px; border-radius: var(--radius);
-      box-shadow: var(--shadow); border: 1px solid rgba(0, 168, 255, 0.05);
-    }
-    .contact-form h2, .contact-info h2 { font-size: 1.8rem; margin-bottom: 25px; }
-    .contact-form label {
-      display: block; font-size: 0.85rem; font-weight: 600;
-      color: var(--text-dark); margin-bottom: 6px;
-    }
-    .contact-form input, .contact-form select, .contact-form textarea {
-      width: 100%; padding: 14px 16px; margin-bottom: 16px;
-      border: 1px solid #cbd5e1; border-radius: 8px; font-family: inherit;
-      font-size: 0.95rem; outline: none; transition: var(--transition); background: var(--bg-light);
-    }
-    .contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus {
-      border-color: var(--primary); box-shadow: 0 0 0 3px rgba(0, 168, 255, 0.15); background: var(--bg-white);
-    }
-    .contact-form button { border: none; width: 100%; padding: 14px; font-size: 1rem; }
-
-    .contact-action-list { display: flex; flex-direction: column; gap: 14px; margin-top: 25px; margin-bottom: 25px; }
-    .contact-action {
-      display: flex; align-items: center; gap: 15px;
-      padding: 16px 20px; border-radius: 12px;
-      background: var(--bg-light); border: 1px solid rgba(0, 168, 255, 0.08);
-      transition: var(--transition); color: var(--text-dark); font-weight: 500;
-    }
-    .contact-action:hover { transform: translateX(5px); box-shadow: var(--shadow-hover); border-color: var(--primary); }
-    .contact-action .action-icon {
-      width: 44px; height: 44px; border-radius: 50%;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 1.2rem; color: #fff; flex-shrink: 0;
-    }
-    .contact-action.fb .action-icon { background: #1877F2; }
-    .contact-action.wa .action-icon { background: #25D366; }
-    .contact-action.call .action-icon { background: var(--primary); }
-    .contact-action.email .action-icon { background: var(--secondary); }
-    .contact-action .action-text { display: flex; flex-direction: column; line-height: 1.3; }
-    .contact-action .action-text .label {
-      font-size: 0.78rem; color: var(--text-body); font-weight: 500;
-      text-transform: uppercase; letter-spacing: 0.5px;
-    }
-    .contact-action .action-text .value { font-size: 0.95rem; color: var(--text-dark); font-weight: 600; }
-    .contact-action .action-arrow { margin-left: auto; color: var(--text-body); font-size: 0.85rem; transition: var(--transition); }
-    .contact-action:hover .action-arrow { color: var(--primary); transform: translateX(3px); }
-
-    .contact-info .info-line {
-      display: flex; align-items: flex-start; gap: 12px;
-      margin-bottom: 14px; font-size: 0.98rem;
-    }
-    .contact-info .info-line > i {
-      color: var(--primary); font-size: 1.1rem;
-      width: 22px; text-align: center; margin-top: 3px; flex-shrink: 0;
-    }
-    .contact-info .info-line .info-text { display: flex; flex-direction: column; gap: 3px; }
-    .contact-info .location-link { color: var(--text-dark); font-weight: 600; transition: var(--transition); }
-    .contact-info .location-link:hover { color: var(--primary); }
-    .contact-info .maps-sublink {
-      font-size: 0.8rem; color: var(--primary); font-weight: 500;
-      display: inline-flex; align-items: center; gap: 4px; transition: var(--transition);
-    }
-    .contact-info .maps-sublink:hover { text-decoration: underline; }
-    .contact-info .maps-sublink i { font-size: 0.65rem; }
-
-    /* ============================================================
-       SERVICE AREA
-       ============================================================ */
-    .service-area-wrapper { display: grid; grid-template-columns: 1fr 1.2fr; gap: 40px; align-items: stretch; }
-    .service-area-info {
-      padding: 45px 35px; background: var(--bg-white); border-radius: var(--radius);
-      box-shadow: var(--shadow); border: 1px solid rgba(0, 168, 255, 0.05);
-      display: flex; flex-direction: column; justify-content: center;
-    }
-    .service-area-info h2 { font-size: 1.8rem; margin-bottom: 15px; }
-    .service-area-info > p { margin-bottom: 25px; }
-
-    .area-list { display: flex; flex-direction: column; gap: 14px; margin-bottom: 25px; }
-    .area-list li {
-      display: flex; align-items: center; gap: 12px;
-      font-weight: 600; color: var(--text-dark);
-      background: var(--bg-light); padding: 14px 18px;
-      border-radius: 12px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
-      transition: var(--transition); border-left: 4px solid var(--primary);
-    }
-    .area-list li:hover { transform: translateX(5px); box-shadow: var(--shadow); }
-    .area-list li i { color: var(--primary); font-size: 1.1rem; flex-shrink: 0; }
-    .area-list li .area-text { display: flex; flex-direction: column; line-height: 1.3; }
-    .area-list li .area-text .area-name { font-size: 0.98rem; color: var(--text-dark); }
-    .area-list li .area-text .area-type {
-      font-size: 0.75rem; color: var(--text-body); font-weight: 500;
-      text-transform: uppercase; letter-spacing: 0.4px;
-    }
-
-    .check-address-box {
-      margin-top: 10px; padding: 20px;
-      background: linear-gradient(135deg, rgba(0, 168, 255, 0.06), rgba(0, 184, 148, 0.06));
-      border-radius: 14px; border: 1px dashed rgba(0, 168, 255, 0.4);
-    }
-    .check-address-box .box-title {
-      display: flex; align-items: center; gap: 8px;
-      font-weight: 600; color: var(--text-dark); font-size: 0.95rem; margin-bottom: 6px;
-    }
-    .check-address-box .box-title i { color: var(--primary); }
-    .check-address-box .box-subtitle { font-size: 0.82rem; color: var(--text-body); margin-bottom: 14px; }
-    .check-btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-      width: 100%; padding: 13px 22px; border-radius: 50px;
-      background: var(--primary); color: #fff; font-weight: 600; font-size: 0.95rem;
-      border: none; cursor: pointer; transition: var(--transition);
-      box-shadow: 0 4px 15px rgba(0, 168, 255, 0.3); font-family: inherit;
-    }
-    .check-btn:hover:not(:disabled) { background: var(--primary-dark); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0, 168, 255, 0.4); }
-    .check-btn:disabled { opacity: 0.7; cursor: not-allowed; }
-    .check-btn .fa-spinner { animation: spin 1s linear infinite; }
-
-    .location-result {
-      margin-top: 14px; padding: 14px 16px; border-radius: 10px;
-      font-size: 0.88rem; display: none; line-height: 1.5;
-    }
-    .location-result.show { display: block; animation: fadeIn 0.4s ease; }
-    .location-result .result-head { display: flex; align-items: center; gap: 10px; font-weight: 700; margin-bottom: 6px; font-size: 0.95rem; }
-    .location-result .result-head i { font-size: 1.1rem; }
-    .location-result .coords { font-size: 0.78rem; color: var(--text-body); margin-top: 6px; font-family: monospace; }
-    .location-result.success { background: rgba(0, 184, 148, 0.1); border: 1px solid rgba(0, 184, 148, 0.3); color: #00795e; }
-    .location-result.success .result-head { color: var(--success); }
-    .location-result.warning { background: rgba(253, 203, 110, 0.15); border: 1px solid rgba(253, 203, 110, 0.5); color: #8a6300; }
-    .location-result.warning .result-head { color: #c98a00; }
-    .location-result.error { background: rgba(225, 112, 85, 0.1); border: 1px solid rgba(225, 112, 85, 0.3); color: #a93f22; }
-    .location-result.error .result-head { color: var(--danger); }
-    .location-result .result-action {
-      margin-top: 10px; display: inline-flex; align-items: center; gap: 6px;
-      font-weight: 600; font-size: 0.85rem; color: var(--primary);
-    }
-
-    .service-area-map {
-      background: var(--bg-white); border-radius: var(--radius);
-      box-shadow: var(--shadow); border: 1px solid rgba(0, 168, 255, 0.05);
-      overflow: hidden; min-height: 480px; position: relative;
-    }
-    .service-area-map iframe { width: 100%; height: 100%; min-height: 480px; border: 0; display: block; filter: saturate(1.05); }
-    .map-legend {
-      position: absolute; bottom: 15px; left: 15px;
-      background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(8px);
-      padding: 12px 16px; border-radius: 12px;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-      font-size: 0.82rem; display: flex; flex-direction: column;
-      gap: 6px; pointer-events: none; max-width: 220px;
-    }
-    .map-legend .legend-title { font-weight: 700; color: var(--text-dark); font-size: 0.85rem; margin-bottom: 2px; }
-    .map-legend .legend-item { display: flex; align-items: center; gap: 8px; color: var(--text-body); font-weight: 500; }
-    .map-legend .legend-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--primary); flex-shrink: 0; }
-    .map-legend .legend-dot.covered { background: var(--secondary); box-shadow: 0 0 0 3px rgba(0, 184, 148, 0.2); }
-    .map-legend .legend-dot.you { background: var(--danger); box-shadow: 0 0 0 3px rgba(225, 112, 85, 0.25); }
-
-    /* ============================================================
-       SECTION HEADER
-       ============================================================ */
-    .section-header { text-align: center; margin-bottom: 40px; }
-    .section-header h2 { font-size: 2rem; margin-bottom: 12px; }
-    .section-header p { max-width: 650px; margin: 0 auto; color: var(--text-body); }
-    .section-header .eyebrow {
-      display: inline-block; font-size: 0.75rem; font-weight: 700;
-      color: var(--primary); letter-spacing: 1.5px; text-transform: uppercase;
-      margin-bottom: 10px; padding: 4px 12px; border-radius: 50px;
-      background: rgba(0, 168, 255, 0.08);
-    }
-
-    /* ============================================================
-       CLIENTS GRID
-       ============================================================ */
-    .clients-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 28px;
-    }
-    .client-card {
-      background: var(--bg-white); padding: 32px 26px;
-      border-radius: var(--radius); box-shadow: var(--shadow);
-      border: 1px solid rgba(0, 168, 255, 0.06); transition: var(--transition);
-      text-align: left; position: relative; overflow: hidden;
-      display: flex; flex-direction: column; gap: 14px;
-    }
-    .client-card.has-badge { padding-top: 56px; }
-    .client-card::before {
-      content: ''; position: absolute; top: 0; left: 0;
-      width: 5px; height: 100%;
-      background: linear-gradient(180deg, var(--primary), var(--secondary));
-    }
-    .client-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-hover); border-color: rgba(0, 168, 255, 0.2); }
-    .client-header { display: flex; align-items: center; gap: 15px; }
-    .client-avatar {
-      width: 56px; height: 56px; border-radius: 14px;
-      background: linear-gradient(135deg, var(--primary), var(--secondary));
-      color: #fff; display: flex; align-items: center; justify-content: center;
-      font-size: 1.5rem; flex-shrink: 0;
-      box-shadow: 0 4px 12px rgba(0, 168, 255, 0.25);
-      transition: var(--transition);
-    }
-    .client-card:hover .client-avatar { transform: rotate(-8deg) scale(1.08); }
-    .client-info { min-width: 0; }
-    .client-info h3 { font-size: 1.05rem; margin-bottom: 4px; color: var(--text-dark); line-height: 1.3; }
-    .client-info .client-location {
-      font-size: 0.82rem; color: var(--text-body);
-      display: flex; align-items: flex-start; gap: 5px; line-height: 1.35;
-    }
-    .client-info .client-location i { color: var(--primary); font-size: 0.75rem; margin-top: 3px; flex-shrink: 0; }
-    .client-services { display: flex; flex-wrap: wrap; gap: 8px; }
-    .client-tag {
-      display: inline-block; background: rgba(0, 168, 255, 0.1);
-      color: var(--primary); font-size: 0.75rem; font-weight: 600;
-      padding: 5px 12px; border-radius: 50px; white-space: nowrap;
-    }
-    .client-tag.green { background: rgba(0, 184, 148, 0.1); color: var(--secondary); }
-    .client-tag.outlet {
-      background: linear-gradient(135deg, rgba(253, 203, 110, 0.25), rgba(249, 185, 59, 0.25));
-      color: #8a6300; border: 1px solid rgba(253, 203, 110, 0.6);
-    }
-    .client-tag.outlet i { margin-right: 4px; font-size: 0.7rem; }
-
-    .client-tag.web {
-      background: linear-gradient(135deg, rgba(0, 168, 255, 0.15), rgba(0, 184, 148, 0.15));
-      color: var(--primary);
-      border: 1px solid rgba(0, 168, 255, 0.35);
-    }
-    .client-tag.web i { margin-right: 4px; font-size: 0.7rem; }
-
-    /* Website client card (clickable showcase) */
-    .client-card.website {
-      cursor: pointer;
-      text-decoration: none;
-      color: inherit;
-    }
-    .client-card.website::before {
-      background: linear-gradient(180deg, var(--accent), #f9b93b, var(--primary));
-    }
-    .client-card.website .client-avatar {
-      background: linear-gradient(135deg, var(--accent), #f9b93b);
-      color: var(--text-dark);
-    }
-    .client-card.website .visit-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-top: 4px;
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--primary);
-      transition: var(--transition);
-    }
-    .client-card.website:hover .visit-link { color: var(--primary-dark); gap: 12px; }
-    .client-card.website .visit-link i { font-size: 0.72rem; }
-
-    .website-badge {
-      position: absolute;
-      top: 14px; right: 14px;
-      background: linear-gradient(135deg, var(--accent), #f9b93b);
-      color: var(--text-dark);
-      font-size: 0.63rem;
-      font-weight: 700;
-      letter-spacing: 0.5px;
-      padding: 5px 11px;
-      border-radius: 50px;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      box-shadow: 0 3px 10px rgba(253, 203, 110, 0.45);
-      text-transform: uppercase;
-      z-index: 2;
-    }
-    .website-badge i { font-size: 0.68rem; }
-
-    .pos-badge {
-      position: absolute; top: 14px; right: 14px;
-      background: linear-gradient(135deg, var(--accent), #f9b93b);
-      color: var(--text-dark); font-size: 0.65rem; font-weight: 700;
-      letter-spacing: 0.5px; padding: 5px 10px; border-radius: 50px;
-      display: inline-flex; align-items: center; gap: 5px;
-      box-shadow: 0 3px 10px rgba(253, 203, 110, 0.4);
-      text-transform: uppercase; z-index: 2;
-    }
-    .pos-badge i { font-size: 0.7rem; }
-
-    /* ============================================================
-       TESTIMONIALS
-       ============================================================ */
-    .testimonials-section {
-      margin-top: 60px; padding: 50px 30px;
-      background: linear-gradient(135deg, rgba(0, 168, 255, 0.05) 0%, rgba(0, 184, 148, 0.05) 100%);
-      border-radius: var(--radius); text-align: center;
-    }
-    .testimonials-section h2 { font-size: 2rem; margin-bottom: 15px; }
-    .testimonials-section > p { max-width: 600px; margin: 0 auto 35px; }
-    .testimonial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
-    .testimonial-card {
-      background: var(--bg-white); padding: 30px 25px; border-radius: var(--radius);
-      box-shadow: var(--shadow); text-align: left; border-left: 4px solid var(--secondary);
-      transition: var(--transition);
-    }
-    .testimonial-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-hover); }
-    .testimonial-card .stars { color: var(--accent); margin-bottom: 12px; font-size: 0.95rem; }
-    .testimonial-card .stars i { transition: transform 0.3s ease; }
-    .testimonial-card:hover .stars i { transform: scale(1.2); }
-    .testimonial-card .quote { font-style: italic; color: var(--text-body); margin-bottom: 18px; line-height: 1.7; }
-    .testimonial-author { display: flex; align-items: center; gap: 12px; }
-    .testimonial-author .avatar {
-      width: 44px; height: 44px; border-radius: 50%;
-      background: var(--primary); color: #fff;
-      display: flex; align-items: center; justify-content: center;
-      font-weight: 700; font-size: 1rem;
-    }
-    .testimonial-author .name { font-weight: 600; color: var(--text-dark); font-size: 0.95rem; }
-    .testimonial-author .role { font-size: 0.82rem; color: var(--text-body); }
-
-    /* ============================================================
-       FAQ
-       ============================================================ */
-    .faq-section { margin-top: 50px; padding: 40px 0; }
-    .faq-section h2 { font-size: 2rem; text-align: center; margin-bottom: 10px; }
-    .faq-section > p { text-align: center; max-width: 600px; margin: 0 auto 35px; }
-    .faq-item {
-      background: var(--bg-white); border-radius: 12px; margin-bottom: 14px;
-      box-shadow: var(--shadow); overflow: hidden; border: 1px solid rgba(0, 168, 255, 0.06);
-      transition: var(--transition);
-    }
-    .faq-item:hover { border-color: rgba(0, 168, 255, 0.2); }
-    .faq-question {
-      width: 100%; padding: 20px 24px; cursor: pointer; font-weight: 600;
-      color: var(--text-dark); display: flex; justify-content: space-between;
-      align-items: center; gap: 15px; transition: var(--transition);
-      background: none; border: none; font-size: 1rem; font-family: inherit; text-align: left;
-    }
-    .faq-question:hover { background: rgba(0, 168, 255, 0.04); }
-    .faq-question i { color: var(--primary); transition: transform 0.3s ease; }
-    .faq-item.open .faq-question i { transform: rotate(180deg); }
-    .faq-answer {
-      max-height: 0; overflow: hidden;
-      transition: max-height 0.35s ease, padding 0.35s ease;
-      padding: 0 24px; color: var(--text-body); font-size: 0.95rem; line-height: 1.7;
-    }
-    .faq-item.open .faq-answer { max-height: 500px; padding: 0 24px 22px; }
-
-    /* ============================================================
-       CTA BANNER
-       ============================================================ */
-    .cta-banner {
-      margin-top: 50px;
-      padding: 50px 40px;
-      border-radius: var(--radius);
-      background: linear-gradient(135deg, var(--text-dark), #1a2a44);
-      color: #fff;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-    .cta-banner::before {
-      content: ''; position: absolute; inset: 0;
-      background: radial-gradient(circle at 20% 20%, rgba(0,168,255,0.25), transparent 50%),
-                  radial-gradient(circle at 80% 80%, rgba(0,184,148,0.25), transparent 50%);
-      animation: gradientShift 12s ease infinite;
-      background-size: 200% 200%;
-    }
-    .cta-banner h2 { color: #fff; font-size: 2rem; margin-bottom: 14px; position: relative; z-index: 1; }
-    .cta-banner p { color: #CBD5E0; max-width: 600px; margin: 0 auto 28px; position: relative; z-index: 1; }
-    .cta-banner .cta-buttons {
-      display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;
-      position: relative; z-index: 1;
-    }
-
-    /* ============================================================
-       BACK TO TOP
-       ============================================================ */
-    .back-to-top {
-      position: fixed; bottom: 25px; left: 25px;
-      width: 48px; height: 48px; border-radius: 50%;
-      background: var(--text-dark); color: #fff;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 1.1rem; cursor: pointer;
-      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
-      opacity: 0; visibility: hidden; transform: translateY(20px);
-      transition: var(--transition); z-index: 999; border: none;
-    }
-    .back-to-top.show { opacity: 1; visibility: visible; transform: translateY(0); }
-    .back-to-top:hover { background: var(--primary); transform: translateY(-3px); }
-
-    /* ============================================================
-       FLOATING WHATSAPP
-       ============================================================ */
-    .whatsapp-float {
-      position: fixed; bottom: 25px; right: 25px;
-      background: #25D366; color: var(--bg-white);
-      width: 60px; height: 60px; border-radius: 50%;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 1.8rem; box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
-      z-index: 1000; transition: var(--transition);
-      animation: pulse 2s infinite;
-    }
-    .whatsapp-float:hover { transform: scale(1.1); background: #1ebe5d; }
-    @keyframes pulse {
-      0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
-      70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
-      100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
-    }
-
-    /* ============================================================
-       FOOTER
-       ============================================================ */
-    .footer {
-      background: var(--text-dark); color: var(--bg-white);
-      text-align: center; padding: 30px 0; font-size: 0.9rem; margin-top: auto;
-    }
-    .footer p { opacity: 0.8; }
-    .footer p:last-child { margin-top: 6px; font-weight: 500; opacity: 1; color: var(--accent); }
-
-    /* ============================================================
-       RESPONSIVE
-       ============================================================ */
-    @media (max-width: 1100px) {
-      .logo-text .company-name { font-size: 0.88rem; }
-      .logo-text .company-tagline { font-size: 0.58rem; }
-      .nav-links li a { font-size: 0.82rem; padding: 8px 12px; }
-    }
-
-    @media (max-width: 992px) {
-      .services-grid { grid-template-columns: repeat(2, 1fr); }
-      .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 40px; }
-      .about-image img { height: 300px; }
-      .contact-form, .contact-info { padding: 25px; }
-      .service-area-wrapper { grid-template-columns: 1fr; gap: 30px; }
-      .service-area-map { min-height: 380px; }
-      .service-area-map iframe { min-height: 380px; }
-
-      .why-stats { grid-template-columns: repeat(2, 1fr); }
-      .why-grid { grid-template-columns: repeat(2, 1fr); }
-      .process-steps { grid-template-columns: repeat(2, 1fr); }
-      .process-track { display: none; }
-      .trust-badges { grid-template-columns: repeat(2, 1fr); }
-    }
-
-    @media (max-width: 768px) {
-      .nav-container { flex-wrap: wrap; justify-content: center; gap: 10px; }
-      .logo { margin-bottom: 0; max-width: 100%; justify-content: center; }
-      .logo-text .company-name { font-size: 0.95rem; }
-      .logo-text .company-tagline { font-size: 0.6rem; }
-      .nav-links { order: 3; width: 100%; justify-content: flex-start; padding: 5px; margin-left: 0; background: transparent; }
-      .nav-links li a { padding: 8px 14px; font-size: 0.85rem; background: var(--bg-light); }
-      .hero { padding: 40px 22px; min-height: 62vh; }
-      .hero-buttons { flex-direction: column; }
-      .hero-buttons .btn { width: 100%; }
-      .stats-grid { grid-template-columns: 1fr; max-width: 400px; }
-      .whatsapp-float { width: 55px; height: 55px; font-size: 1.6rem; bottom: 20px; right: 20px; }
-      .back-to-top { width: 44px; height: 44px; bottom: 20px; left: 20px; }
-      .stat-number { font-size: 2rem; }
-      .stat-number.stat-text { font-size: 1.6rem; }
-      .service-area-info { padding: 30px 22px; }
-      .service-area-map { min-height: 320px; }
-      .service-area-map iframe { min-height: 320px; }
-      .map-legend { font-size: 0.75rem; padding: 10px 12px; max-width: 180px; }
-      .cta-banner { padding: 35px 22px; }
-      .cta-banner h2 { font-size: 1.5rem; }
-
-      .services-grid { grid-template-columns: 1fr; }
-
-      .why-header { padding: 42px 22px 38px; }
-      .why-stats { grid-template-columns: 1fr 1fr; gap: 15px; }
-      .why-grid { grid-template-columns: 1fr; }
-      .why-process { padding: 35px 22px; }
-      .process-steps { grid-template-columns: 1fr; gap: 35px; }
-      .why-compare { grid-template-columns: 1fr; }
-      .why-guarantee { padding: 40px 22px; }
-      .why-guarantee h2 { font-size: 1.45rem; }
-      .ws-number { font-size: 1.7rem; }
-      .trust-badges { grid-template-columns: 1fr 1fr; }
-      .compare-col { padding: 30px 24px; }
-    }
-
-    @media (max-width: 480px) {
-      .logo img { height: 42px; }
-      .logo-text .company-name { font-size: 0.85rem; }
-      .logo-text .company-tagline { font-size: 0.55rem; }
-      .map-legend { display: none; }
-      .hero-features { gap: 12px; font-size: 0.8rem; }
-
-      .why-stats { grid-template-columns: 1fr; }
-      .trust-badges { grid-template-columns: 1fr; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-      }
-      .reveal { opacity: 1; transform: none; }
-    }
-  </style>
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-  <!-- ===== PAGE LOADER ===== -->
-  <div class="page-loader" id="pageLoader">
-    <div class="loader-ring"></div>
-    <div class="loader-text">SAJILO DIGITAL</div>
+<header class="site-bar" id="siteBar">
+  <div class="container site-bar__in">
+    <a href="#home" class="brand" data-tab-link="home" aria-label="Sajilo Digital Communication, home">
+      <img src="images/logo.webp" alt="" width="40" height="40">
+      <span class="brand__text">
+        <span class="brand__name">Sajilo Digital</span>
+        <span class="brand__sub">Communication · Bara, Nepal</span>
+      </span>
+    </a>
+
+    <nav aria-label="Primary">
+      <ul class="tabs" id="tabs">
+        <li><a href="#home" data-tab-link="home" aria-current="page">Home</a></li>
+        <li><a href="#services" data-tab-link="services">Services</a></li>
+        <li><a href="#why-us" data-tab-link="why-us">Why us</a></li>
+        <li><a href="#about" data-tab-link="about">About</a></li>
+        <li><a href="#clients" data-tab-link="clients">Clients</a></li>
+        <li><a href="#service-area" data-tab-link="service-area">Service area</a></li>
+        <li><a href="#contact" data-tab-link="contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a class="btn btn--primary bar-cta" href="#contact" data-tab-link="contact">Get a free visit</a>
+
+    <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="mobilePanel" aria-label="Open menu">
+      <svg class="i-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      <svg class="i-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
   </div>
 
-  <!-- ===== HEADER ===== -->
-  <header class="header" id="siteHeader">
-    <div class="container nav-container">
-      <a href="#" class="logo" onclick="switchTab('home'); return false;">
-        <img src="logo1.jpeg" alt="Sajilo Digital Communication Logo">
-        <div class="logo-text">
-          <span class="company-name">Sajilo Digital Communication</span>
-          <span class="company-tagline">CCTV • Networking • Security</span>
-        </div>
-      </a>
+  <div class="mobile-panel" id="mobilePanel">
+    <ul>
+      <li><a href="#home" data-tab-link="home" aria-current="page">Home</a></li>
+      <li><a href="#services" data-tab-link="services">Services</a></li>
+      <li><a href="#why-us" data-tab-link="why-us">Why us</a></li>
+      <li><a href="#about" data-tab-link="about">About</a></li>
+      <li><a href="#clients" data-tab-link="clients">Clients</a></li>
+      <li><a href="#service-area" data-tab-link="service-area">Service area</a></li>
+      <li><a href="#contact" data-tab-link="contact">Contact</a></li>
+    </ul>
+    <a class="btn btn--primary" href="#contact" data-tab-link="contact">Get a free site visit</a>
+  </div>
+</header>
 
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#" class="tab-link active" data-tab="home" onclick="switchTab('home', event)" aria-current="page">Home</a></li>
-        <li><a href="#" class="tab-link" data-tab="services" onclick="switchTab('services', event)">Services</a></li>
-        <li><a href="#" class="tab-link" data-tab="why-us" onclick="switchTab('why-us', event)">Why Us</a></li>
-        <li><a href="#" class="tab-link" data-tab="about" onclick="switchTab('about', event)">About</a></li>
-        <li><a href="#" class="tab-link" data-tab="clients" onclick="switchTab('clients', event)">Clients</a></li>
-        <li><a href="#" class="tab-link" data-tab="service-area" onclick="switchTab('service-area', event)">Service Area</a></li>
-        <li><a href="#" class="tab-link" data-tab="contact" onclick="switchTab('contact', event)">Contact</a></li>
-      </ul>
-    </div>
-  </header>
+<main id="main">
 
-  <!-- ===== MAIN ===== -->
-  <main class="main-content">
-    <div class="container">
-
-      <!-- ================= HOME TAB ================= -->
-      <div id="home" class="tab-content active">
-
-        <section class="hero">
-          <div class="hero-bg"></div>
-          <div class="hero-overlay"></div>
-          <div class="hero-orb orb-1"></div>
-          <div class="hero-orb orb-2"></div>
-          <div class="hero-orb orb-3"></div>
-
-          <div class="hero-content">
-            <div class="hero-badge">
-              <i class="fas fa-shield-alt" aria-hidden="true"></i>
-              Trusted Security & Networking Partner in Bara
-            </div>
-            <h1>
-              <span class="gradient-text">Security. Connectivity.</span>
-              <span class="typed-line"><span class="typed-text" id="typedText"></span></span>
-            </h1>
-            <p>From HD CCTV surveillance to internal, external, and short-range networking — Sajilo Digital Communication builds reliable, secure infrastructure for homes and businesses in Jeetpur-Simara and beyond.</p>
-            <div class="hero-buttons">
-              <a href="#" class="btn btn-accent" onclick="switchTab('contact', event)">
-                <i class="fas fa-shield-alt" aria-hidden="true"></i> Get a Free Site Visit
-              </a>
-              <a href="#" class="btn btn-outline" onclick="switchTab('services', event)" style="color: white; border-color: white;">
-                Explore Services
-              </a>
-            </div>
-            <div class="hero-features">
-              <div class="hf"><i class="fas fa-check-circle" aria-hidden="true"></i> Free Site Survey</div>
-              <div class="hf"><i class="fas fa-check-circle" aria-hidden="true"></i> Certified Technicians</div>
-              <div class="hf"><i class="fas fa-check-circle" aria-hidden="true"></i> Same Day Visit</div>
+  <!-- ============ HOME ============ -->
+  <div class="tab-content" id="home">
+    <section class="hero">
+      <div class="container">
+        <div class="hero__grid">
+          <div>
+            <h1>Security that shows up when you call.</h1>
+            <p class="lead">CCTV and networking across Bara, installed by a certified local team.</p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#contact" data-tab-link="contact">Get a free site visit</a>
+              <a class="btn btn--outline" href="#services" data-tab-link="services">See what we install</a>
             </div>
           </div>
-        </section>
-
-        <div class="stats-grid">
-          <div class="stat-item reveal">
-            <div class="stat-number" data-target="5" data-suffix="+">0</div>
-            <div class="stat-label">Years Experience</div>
-          </div>
-          <div class="stat-item reveal delay-1">
-            <div class="stat-number stat-text">Same Day</div>
-            <div class="stat-label">On-Site Visit</div>
-          </div>
+          <figure class="hero__frame" data-slot="hero" data-alt="A technician fixing a CCTV camera on a shopfront wall, a second worker below holding the cable">
+            <img src="images/crew-1536.webp" srcset="images/crew-800.webp 800w, images/crew-1280.webp 1280w, images/crew-1536.webp 1536w" sizes="(max-width: 60rem) 100vw, 55vw" width="1536" height="1024" alt="A technician fixing a CCTV camera on a shopfront wall, a second worker below holding the cable" fetchpriority="high">
+          </figure>
         </div>
 
-        <section class="faq-section">
-          <div class="section-header reveal">
-            <span class="eyebrow">Got Questions?</span>
-            <h2>Frequently Asked Questions</h2>
-            <p>Quick answers to what customers ask us most.</p>
-          </div>
-
-          <div class="faq-item reveal">
-            <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
-              How fast can you install CCTV at my home?
-              <i class="fas fa-chevron-down" aria-hidden="true"></i>
-            </button>
-            <div class="faq-answer">For most areas in Jeetpur-Simara, Parsagadhi, and Sakhuwaparsauni, we can complete CCTV installation within 24–48 hours of your request. Just call or WhatsApp us at +977 9802596081.</div>
-          </div>
-
-          <div class="faq-item reveal delay-1">
-            <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
-              Do you provide networking for offices?
-              <i class="fas fa-chevron-down" aria-hidden="true"></i>
-            </button>
-            <div class="faq-answer">Yes! We design and set up internal office networks, Wi-Fi routing, structured cabling, and external fiber optic connections. We also install short-range links between nearby buildings or devices.</div>
-          </div>
-
-          <div class="faq-item reveal delay-2">
-            <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
-              Do you provide CCTV cameras with mobile viewing?
-              <i class="fas fa-chevron-down" aria-hidden="true"></i>
-            </button>
-            <div class="faq-answer">Yes. All our CCTV installations come with mobile remote viewing so you can monitor your home or business from anywhere using your smartphone.</div>
-          </div>
-
-          <div class="faq-item reveal delay-3">
-            <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
-              What is short-range networking and where is it used?
-              <i class="fas fa-chevron-down" aria-hidden="true"></i>
-            </button>
-            <div class="faq-answer">Short-range networking connects devices or buildings that are close together — for example, linking two nearby shops, extending Wi-Fi across a compound, or creating a local hotspot. It's fast, reliable, and cost-effective for compact areas.</div>
-          </div>
-
-          <div class="faq-item reveal">
-            <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
-              What areas do you serve?
-              <i class="fas fa-chevron-down" aria-hidden="true"></i>
-            </button>
-            <div class="faq-answer">We serve the entire Jeetpur-Simara Sub-Metropolitan City, Parsagadhi Municipality, and Sakhuwaparsauni Rural Municipality. Check our Service Area tab to check your exact location on the map.</div>
-          </div>
-
-          <div class="faq-item reveal delay-1">
-            <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
-              Do you offer maintenance for existing CCTV systems?
-              <i class="fas fa-chevron-down" aria-hidden="true"></i>
-            </button>
-            <div class="faq-answer">Absolutely. We service and repair CCTV systems even if they were installed by someone else. We also offer routine maintenance contracts for businesses.</div>
-          </div>
-        </section>
-
-        <section class="cta-banner reveal">
-          <h2>Ready to Secure & Connect Your Space?</h2>
-          <p>Get a free site survey and a custom quote within 24 hours. No obligation, no pressure — just clear, honest advice from a local team.</p>
-          <div class="cta-buttons">
-            <a href="#" class="btn btn-accent" onclick="switchTab('contact', event)">Request Free Quote</a>
-            <a href="https://wa.me/9779802596081?text=Hello%20Sajilo%20Digital%2C%20I%20would%20like%20a%20free%20site%20survey." target="_blank" rel="noopener" class="btn btn-outline" style="color:#fff; border-color:#fff;">
-              <i class="fab fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp
-            </a>
-          </div>
-        </section>
-
-      </div>
-
-      <!-- ================= SERVICES TAB ================= -->
-      <div id="services" class="tab-content">
-        <div class="section-header reveal">
-          <span class="eyebrow">What We Do</span>
-          <h2>Our Core Solutions</h2>
-          <p>End-to-end security, networking, and digital services built for reliability, clarity, and peace of mind.</p>
-        </div>
-
-        <div class="services-grid">
-
-          <!-- CCTV -->
-          <div class="service-card reveal">
-            <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=900&q=80');">
-              <div class="service-image-overlay">
-                <div class="icon-wrap"><i class="fas fa-video" aria-hidden="true"></i></div>
-                <span class="img-tag">Surveillance</span>
-              </div>
-            </div>
-            <div class="service-body">
-              <h3>CCTV & Security Systems</h3>
-              <p>Protect what matters most. We supply, install, and maintain HD and IP camera systems with remote viewing on your smartphone.</p>
-              <ul>
-                <li><i class="fas fa-check-circle" aria-hidden="true"></i> HD & IP Camera Setup</li>
-                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Mobile Remote Viewing</li>
-                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Night Vision & Motion Alerts</li>
-                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Routine Maintenance & Repair</li>
-              </ul>
-              <a href="#" class="btn btn-primary" onclick="switchTab('contact', event)">Secure My Property</a>
-            </div>
-          </div>
-
-          <!-- Internal Networking -->
-          <div class="service-card reveal delay-1">
-            <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1597733336794-12d05021d510?auto=format&fit=crop&w=900&q=80');">
-              <div class="service-image-overlay">
-                <div class="icon-wrap"><i class="fas fa-network-wired" aria-hidden="true"></i></div>
-                <span class="img-tag">Internal</span>
-              </div>
-            </div>
-            <div class="service-body">
-              <h3>Internal Networking</h3>
-              <p>Optimize your office or home workflow. We design and set up seamless internal networks for maximum productivity.</p>
-              <ul>
-                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Office LAN Setup</li>
-                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Wi-Fi Routing & Configuration</li>
-                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Structured Cabling Solutions</li>
-                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Switch & Router Configuration</li>
-              </ul>
-              <a href="#" class="btn btn-primary" onclick="switchTab('contact', event)">Optimize My Space</a>
-            </div>
-          </div>
-
-          <!-- External Networking -->
-          <div class="service-card reveal delay-2">
-            <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1606765962248-7ff407b51667?auto=format&fit=crop&w=900&q=80');">
-              <div class="service-image-overlay">
-                <div class="icon-wrap"><i class="fas fa-broadcast-tower" aria-hidden="true"></i></div>
-                <span class="img-tag">External</span>
-              </div>
-            </div>
-            <div class="service-body">
-              <h3>External Networking</h3>
-              <p>Connecting distances. Expert fiber optic and cable solutions for long-distance data transmission between buildings and sites.</p>
-              <ul>
-                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Fiber Optic Cable Splicing</li>
-                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Long-Distance Fiber Laying</li>
-                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Network Backbone Setup</li>
-                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Outdoor Cable Management</li>
-              </ul>
-              <a href="#" class="btn btn-primary" onclick="switchTab('contact', event)">Consult an Expert</a>
-            </div>
-          </div>
-
-          <!-- Short Range Networking -->
-          <div class="service-card reveal delay-3">
-            <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1606904825846-647eb07f5be2?auto=format&fit=crop&w=900&q=80');">
-              <div class="service-image-overlay">
-                <div class="icon-wrap"><i class="fas fa-wifi" aria-hidden="true"></i></div>
-                <span class="img-tag">Short Range</span>
-              </div>
-            </div>
-            <div class="service-body">
-              <h3>Short Range Networking</h3>
-              <p>Fast, compact, and cost-effective connectivity for nearby buildings, shops, and devices — perfect for small campuses and local links.</p>
-              <ul>
-                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Point-to-Point Wireless Links</li>
-                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Wi-Fi Access Point Installation</li>
-                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Building-to-Building Connections</li>
-                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Hotspot & Mesh Setup</li>
-              </ul>
-              <a href="#" class="btn btn-primary" onclick="switchTab('contact', event)">Connect Nearby Sites</a>
-            </div>
-          </div>
-
-          <!-- Web Designing -->
-          <div class="service-card reveal delay-4">
-            <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=900&q=80');">
-              <div class="service-image-overlay">
-                <div class="icon-wrap"><i class="fas fa-laptop-code" aria-hidden="true"></i></div>
-                <span class="img-tag">Digital</span>
-              </div>
-            </div>
-            <div class="service-body">
-              <h3>Web Designing & Development</h3>
-              <p>Get a modern, mobile-friendly website that represents your business professionally and brings in more customers online.</p>
-              <ul>
-                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Business & Portfolio Websites</li>
-                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Mobile-Responsive Design</li>
-                <li><i class="fas fa-check-circle" aria-hidden="true"></i> Domain, Hosting & Email Setup</li>
-                <li><i class="fas fa-check-circle" aria-hidden="true"></i> SEO Basics & Speed Optimization</li>
-              </ul>
-              <a href="#" class="btn btn-primary" onclick="switchTab('contact', event)">Build My Website</a>
-            </div>
-          </div>
-
-          <!-- Custom Solutions -->
-          <div class="service-card custom reveal delay-4">
-            <div class="service-body">
-              <div class="custom-icon"><i class="fas fa-lightbulb" aria-hidden="true"></i></div>
-              <h3>Need Something Custom?</h3>
-              <p>Every project is different. Tell us what you're trying to achieve — we'll design a tailored solution that fits your budget and site.</p>
-              <a href="#" class="btn btn-accent" onclick="switchTab('contact', event)">
-                <i class="fas fa-comments" aria-hidden="true"></i> Talk to Our Team
-              </a>
-            </div>
-          </div>
-
+        <div class="facts" data-reveal>
+          <ul>
+            <li><b>Free site survey</b>Written quote before any work</li>
+            <li><b>Same-day visits</b>Across Jeetpur-Simara</li>
+            <li><b>Mobile viewing</b>Set up on every CCTV job</li>
+            <li><b>Local team</b>Based at Jeetpur Tedha Road</li>
+          </ul>
         </div>
       </div>
+    </section>
 
-      <!-- ================= WHY US TAB ================= -->
-      <div id="why-us" class="tab-content">
-
-        <div class="why-header reveal">
-          <div class="eyebrow">
-            <i class="fas fa-award" aria-hidden="true"></i>
-            Why Sajilo Digital
-          </div>
-          <h2>The Local Team <span class="highlight">Bara Trusts</span></h2>
-          <p>We're not just another installer. We're your neighbours — a certified local team that answers the phone, shows up on time, and stands behind every cable and code we deliver.</p>
+    <section class="section">
+      <div class="container">
+        <div class="head-split">
+          <h2>What we install</h2>
+          <p class="lead">Five services, one local team: from a single camera on a shopfront to a fibre line between buildings.</p>
         </div>
-
-        <div class="why-stats">
-          <div class="reveal wd-1">
-            <div class="why-stat">
-              <div class="ws-icon"><i class="fas fa-calendar-check" aria-hidden="true"></i></div>
-              <div class="ws-number" data-target="5" data-suffix="+">0</div>
-              <div class="ws-label">Years of Experience</div>
-            </div>
-          </div>
-          <div class="reveal wd-2">
-            <div class="why-stat">
-              <div class="ws-icon"><i class="fas fa-map-location-dot" aria-hidden="true"></i></div>
-              <div class="ws-number" data-target="3" data-suffix="">0</div>
-              <div class="ws-label">Municipalities Covered</div>
-            </div>
-          </div>
-          <div class="reveal wd-3">
-            <div class="why-stat">
-              <div class="ws-icon"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
-              <div class="ws-number" data-target="100" data-suffix="%">0</div>
-              <div class="ws-label">Warranty-Backed Work</div>
-            </div>
-          </div>
-          <div class="reveal wd-4">
-            <div class="why-stat">
-              <div class="ws-icon"><i class="fas fa-headset" aria-hidden="true"></i></div>
-              <div class="ws-number" data-target="24" data-suffix="/7">0</div>
-              <div class="ws-label">Support Available</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="why-grid">
-
-          <div class="reveal wd-1">
-            <article class="why-card">
-              <span class="card-index" aria-hidden="true">01</span>
-              <div class="why-icon"><i class="fas fa-location-dot" aria-hidden="true"></i></div>
-              <h3>Fast Local Support</h3>
-              <p>Based in Jeetpur-Simara. When something needs attention, we're minutes away — not hours or days. Real people, real fast.</p>
-            </article>
-          </div>
-
-          <div class="reveal wd-2">
-            <article class="why-card">
-              <span class="card-index" aria-hidden="true">02</span>
-              <div class="why-icon"><i class="fas fa-certificate" aria-hidden="true"></i></div>
-              <h3>Certified Technicians</h3>
-              <p>Trained in fiber splicing, structured cabling, HD/IP camera systems, and responsive web design — done right the first time.</p>
-            </article>
-          </div>
-
-          <div class="reveal wd-3">
-            <article class="why-card">
-              <span class="card-index" aria-hidden="true">03</span>
-              <div class="why-icon"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
-              <h3>Advanced Security Tech</h3>
-              <p>HD &amp; IP cameras with night vision, motion alerts, and live mobile viewing — from anywhere in the world, on any device.</p>
-            </article>
-          </div>
-
-          <div class="reveal wd-1">
-            <article class="why-card">
-              <span class="card-index" aria-hidden="true">04</span>
-              <div class="why-icon"><i class="fas fa-file-invoice-dollar" aria-hidden="true"></i></div>
-              <h3>Transparent Pricing</h3>
-              <p>Free site survey, a clear written quote, and no hidden charges. You review and approve everything before we lift a tool.</p>
-            </article>
-          </div>
-
-          <div class="reveal wd-2">
-            <article class="why-card">
-              <span class="card-index" aria-hidden="true">05</span>
-              <div class="why-icon"><i class="fas fa-award" aria-hidden="true"></i></div>
-              <h3>Warranty-Backed Work</h3>
-              <p>Every installation is covered by a written warranty and real after-sales support. We don't disappear after the handover.</p>
-            </article>
-          </div>
-
-          <div class="reveal wd-3">
-            <article class="why-card">
-              <span class="card-index" aria-hidden="true">06</span>
-              <div class="why-icon"><i class="fas fa-box-open" aria-hidden="true"></i></div>
-              <h3>Genuine Branded Equipment</h3>
-              <p>Sourced only from authorized distributors — no refurbished parts, no shortcuts, and no nasty surprises down the line.</p>
-            </article>
-          </div>
-
-        </div>
-
-        <div class="why-process reveal">
-          <div class="process-head">
-            <h3>How We Work</h3>
-            <p>A simple four-step process from your first call to final handover.</p>
-          </div>
-
-          <div class="process-steps">
-            <div class="process-track" aria-hidden="true"></div>
-
-            <div class="process-step">
-              <div class="step-num">01</div>
-              <h4>Free Consultation</h4>
-              <p>Call or WhatsApp us and describe what you need. We'll advise honestly — even if it means a smaller job.</p>
-            </div>
-
-            <div class="process-step">
-              <div class="step-num">02</div>
-              <h4>Site Survey &amp; Quote</h4>
-              <p>We visit your site, assess the layout, and hand you a clear written quote with no hidden extras.</p>
-            </div>
-
-            <div class="process-step">
-              <div class="step-num">03</div>
-              <h4>Professional Installation</h4>
-              <p>Our certified technicians install everything with neat cabling and configure it end-to-end.</p>
-            </div>
-
-            <div class="process-step">
-              <div class="step-num">04</div>
-              <h4>After-Sales Support</h4>
-              <p>We hand over with a walkthrough, warranty, and a support line you can actually reach.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="why-compare">
-
-          <div class="compare-col us reveal">
-            <h3>
-              <i class="fas fa-circle-check" aria-hidden="true"></i>
-              Sajilo Digital
-              <span class="us-badge">Recommended</span>
-            </h3>
-            <p class="compare-sub">What you get when you work with us</p>
-            <ul>
-              <li><i class="fas fa-check" aria-hidden="true"></i> Free site survey &amp; written quote</li>
-              <li><i class="fas fa-check" aria-hidden="true"></i> Certified, trained technicians</li>
-              <li><i class="fas fa-check" aria-hidden="true"></i> Genuine branded equipment only</li>
-              <li><i class="fas fa-check" aria-hidden="true"></i> Written warranty on every install</li>
-              <li><i class="fas fa-check" aria-hidden="true"></i> Same-day on-site visit</li>
-              <li><i class="fas fa-check" aria-hidden="true"></i> Mobile remote viewing configured</li>
-            </ul>
-          </div>
-
-          <div class="compare-col them reveal wd-2">
-            <h3>
-              <i class="fas fa-circle-minus" aria-hidden="true"></i>
-              Typical Provider
-            </h3>
-            <p class="compare-sub">What you often end up with elsewhere</p>
-            <ul>
-              <li><i class="fas fa-xmark" aria-hidden="true"></i> Paid or no site survey at all</li>
-              <li><i class="fas fa-xmark" aria-hidden="true"></i> Untrained or casual labour</li>
-              <li><i class="fas fa-xmark" aria-hidden="true"></i> Mixed or refurbished stock</li>
-              <li><i class="fas fa-xmark" aria-hidden="true"></i> Little to no warranty support</li>
-              <li><i class="fas fa-xmark" aria-hidden="true"></i> Delayed or no response</li>
-              <li><i class="fas fa-xmark" aria-hidden="true"></i> Basic recording only, no remote access</li>
-            </ul>
-          </div>
-
-        </div>
-
-        <div class="why-trust reveal">
-          <h3>Trusted &amp; Backed By</h3>
-          <p>Standards and partners that keep our work reliable, safe, and future-proof.</p>
-          <div class="trust-badges">
-            <div class="trust-badge">
-              <i class="fas fa-shield-halved" aria-hidden="true"></i>
-              <span>Warranty on Every Install</span>
-            </div>
-            <div class="trust-badge">
-              <i class="fas fa-certificate" aria-hidden="true"></i>
-              <span>Certified Technicians</span>
-            </div>
-            <div class="trust-badge">
-              <i class="fas fa-box-open" aria-hidden="true"></i>
-              <span>Genuine Branded Stock</span>
-            </div>
-            <div class="trust-badge">
-              <i class="fas fa-headset" aria-hidden="true"></i>
-              <span>Local After-Sales Support</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="why-guarantee reveal">
-          <h2>Our Promise to You</h2>
-          <p>No pressure, no hidden costs, and no cut corners — just honest work from a team that lives in the same community you do.</p>
-
-          <div class="guarantee-chips">
-            <span class="g-chip"><i class="fas fa-check-circle" aria-hidden="true"></i> Free Site Survey</span>
-            <span class="g-chip"><i class="fas fa-check-circle" aria-hidden="true"></i> Written Warranty</span>
-            <span class="g-chip"><i class="fas fa-check-circle" aria-hidden="true"></i> No Hidden Charges</span>
-            <span class="g-chip"><i class="fas fa-check-circle" aria-hidden="true"></i> Same Day Response</span>
-          </div>
-
-          <div class="cta-buttons">
-            <a href="#" class="btn btn-accent" onclick="switchTab('contact', event)">Request Free Quote</a>
-            <a href="https://wa.me/9779802596081?text=Hello%20Sajilo%20Digital%2C%20I%20would%20like%20to%20know%20more%20about%20your%20services."
-               target="_blank" rel="noopener" class="btn btn-outline" style="color:#fff; border-color:#fff;">
-              <i class="fab fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp
-            </a>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- ================= ABOUT TAB ================= -->
-      <div id="about" class="tab-content">
-        <div class="about-grid">
-          <div class="about-text reveal">
-            <span class="eyebrow">About Us</span>
-            <h2>Your Local Security & Networking Partner</h2>
-            <p>Sajilo Digital Communication was founded with a simple mission: to simplify security and connectivity for the people of Bara and surrounding regions. Located in Jeetpur-Simara, we understand the local challenges better than anyone else.</p>
-            <p>Whether you're a homeowner looking for reliable CCTV or a business requiring a robust network infrastructure, we bridge the gap between you and the technology you need. We don't just sell services — we build long-term relationships based on trust, quality, and rapid service.</p>
-            <ul style="margin-top: 20px; display:flex; flex-direction:column; gap:10px;">
-              <li style="display:flex; align-items:center; gap:10px;"><i class="fas fa-check-circle" style="color: var(--secondary);" aria-hidden="true"></i> Locally owned & operated in Jeetpur-Simara</li>
-              <li style="display:flex; align-items:center; gap:10px;"><i class="fas fa-check-circle" style="color: var(--secondary);" aria-hidden="true"></i> Same day on-site visits available</li>
-              <li style="display:flex; align-items:center; gap:10px;"><i class="fas fa-check-circle" style="color: var(--secondary);" aria-hidden="true"></i> Warranty-backed installations</li>
-            </ul>
-          </div>
-          <div class="about-image reveal delay-1">
-            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=80" alt="Technician working on networking equipment" loading="lazy">
-          </div>
-        </div>
-      </div>
-
-      <!-- ================= CLIENTS TAB ================= -->
-      <div id="clients" class="tab-content">
-        <div class="section-header reveal">
-          <span class="eyebrow">Trusted By Many</span>
-          <h2>Our Valued Clients</h2>
-          <p>Businesses and institutions across Bara trust Sajilo Digital Communication for reliable security, networking, and web design.</p>
-        </div>
-
-        <div class="clients-grid">
-
-          <!-- ===== BT Suppliers — Website We Built ===== -->
-          <a href="https://btsuppliers.com.np/" target="_blank" rel="noopener" class="client-card website has-badge reveal">
-            <span class="website-badge">
-              <i class="fas fa-laptop-code" aria-hidden="true"></i> Website We Built
+        <ul class="rows">
+          <li><a class="row-item" href="#services" data-tab-link="services">
+            <h3>CCTV &amp; security</h3>
+            <p>HD and IP cameras with night vision and mobile remote viewing. Supplied, installed, maintained and repaired.</p>
+            <span class="link-arrow">Details
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
-            <div class="client-header">
-              <div class="client-avatar"><i class="fas fa-globe" aria-hidden="true"></i></div>
-              <div class="client-info">
-                <h3>BT Suppliers</h3>
-                <div class="client-location">
-                  <i class="fas fa-link" aria-hidden="true"></i>
-                  btsuppliers.com.np
-                </div>
-              </div>
-            </div>
-            <div class="client-services">
-              <span class="client-tag web">
-                <i class="fas fa-laptop-code" aria-hidden="true"></i>Web Designing
-              </span>
-              <span class="client-tag green">Development</span>
-              <span class="client-tag">Responsive Design</span>
-              <span class="client-tag green">SEO Setup</span>
-            </div>
-            <span class="visit-link">
-              Visit Live Website <i class="fas fa-arrow-right" aria-hidden="true"></i>
+          </a></li>
+          <li><a class="row-item" href="#services" data-tab-link="services">
+            <h3>Internal networking</h3>
+            <p>Office LANs, Wi-Fi routing, structured cabling and switch configuration that stays up.</p>
+            <span class="link-arrow">Details
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
+          </a></li>
+          <li><a class="row-item" href="#services" data-tab-link="services">
+            <h3>External networking</h3>
+            <p>Fibre optic splicing and long-distance cable runs between buildings and sites.</p>
+            <span class="link-arrow">Details
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+          </a></li>
+          <li><a class="row-item" href="#services" data-tab-link="services">
+            <h3>Short-range networking</h3>
+            <p>Point-to-point wireless links between nearby shops, buildings and devices.</p>
+            <span class="link-arrow">Details
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+          </a></li>
+          <li><a class="row-item" href="#services" data-tab-link="services">
+            <h3>Web design</h3>
+            <p>Business and portfolio websites with domain, hosting and email set up.</p>
+            <span class="link-arrow">Details
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+          </a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--band">
+      <div class="container">
+        <div class="showcase">
+          <div class="showcase__text">
+            <h2>A website, built here</h2>
+            <p>We designed and built btsuppliers.com.np, a B2B technology supplier in Nepal, from first layout to a live site with its own shop front.</p>
+            <div class="showcase__meta">
+              <a class="link-arrow" href="https://btsuppliers.com.np/" target="_blank" rel="noopener">
+                Visit btsuppliers.com.np
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </div>
+          <a class="showcase__shot" href="https://btsuppliers.com.np/" target="_blank" rel="noopener" aria-label="BT Suppliers website, opened live">
+            <img src="images/btsuppliers-1440.webp" width="1440" height="900" alt="The BT Suppliers homepage we built" loading="lazy">
           </a>
-
-          <!-- ===== Anmol Sweets ===== -->
-          <div class="client-card reveal">
-            <div class="client-header">
-              <div class="client-avatar"><i class="fas fa-store" aria-hidden="true"></i></div>
-              <div class="client-info">
-                <h3>Anmol Sweets</h3>
-                <div class="client-location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Jeetpur, Bara</div>
-              </div>
-            </div>
-            <div class="client-services">
-              <span class="client-tag">Outlet</span>
-              <span class="client-tag green">Factory</span>
-              <span class="client-tag">CCTV</span>
-              <span class="client-tag green">Networking</span>
-            </div>
-          </div>
-
-          <!-- ===== Binod Line Hotel ===== -->
-          <div class="client-card reveal delay-1">
-            <div class="client-header">
-              <div class="client-avatar"><i class="fas fa-hotel" aria-hidden="true"></i></div>
-              <div class="client-info">
-                <h3>Binod Line Hotel</h3>
-                <div class="client-location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Jeetpur, Bara</div>
-              </div>
-            </div>
-            <div class="client-services">
-              <span class="client-tag">CCTV</span>
-              <span class="client-tag green">Networking</span>
-            </div>
-          </div>
-
-          <!-- ===== Ghimire General & Dairy ===== -->
-          <div class="client-card has-badge reveal delay-2">
-            <span class="pos-badge"><i class="fas fa-store-alt" aria-hidden="true"></i> Point of Sale</span>
-            <div class="client-header">
-              <div class="client-avatar"><i class="fas fa-cow" aria-hidden="true"></i></div>
-              <div class="client-info">
-                <h3>Ghimire General tatha Dudh Dairy Pasal</h3>
-                <div class="client-location">
-                  <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
-                  Jeetpur-Simara-7, Jeetpur Tedha Road, Bara, Nepal
-                </div>
-              </div>
-            </div>
-            <div class="client-services">
-              <span class="client-tag">CCTV</span>
-              <span class="client-tag green">Networking</span>
-              <span class="client-tag outlet">
-                <i class="fas fa-store-alt" aria-hidden="true"></i>Authorized Point of Sale
-              </span>
-            </div>
-          </div>
-
         </div>
-
-        <p style="margin-top: 35px; font-style: italic; text-align: center;" class="reveal">...and many more local businesses, homes, and offices across the region.</p>
-
-        <section class="testimonials-section">
-          <div class="section-header reveal">
-            <span class="eyebrow">Testimonials</span>
-            <h2>What Our Clients Say</h2>
-            <p>Real feedback from real customers in Bara.</p>
-          </div>
-          <div class="testimonial-grid">
-            <div class="testimonial-card reveal">
-              <div class="stars"><i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i></div>
-              <p class="quote">"Excellent CCTV installation service. The clarity is superb and we can monitor everything from our phones. Very professional team."</p>
-              <div class="testimonial-author">
-                <div class="avatar">S</div>
-                <div>
-                  <div class="name">Business Owner</div>
-                  <div class="role">Jeetpur, Bara</div>
-                </div>
-              </div>
-            </div>
-            <div class="testimonial-card reveal delay-1">
-              <div class="stars"><i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i></div>
-              <p class="quote">"Our office network was always dropping. Since Sajilo Digital set up our internal networking, we haven't had a single issue. Fast and reliable."</p>
-              <div class="testimonial-author">
-                <div class="avatar">H</div>
-                <div>
-                  <div class="name">Hotel Manager</div>
-                  <div class="role">Jeetpur, Bara</div>
-                </div>
-              </div>
-            </div>
-            <div class="testimonial-card reveal delay-2">
-              <div class="stars"><i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star-half-alt" aria-hidden="true"></i></div>
-              <p class="quote">"Needed urgent fiber splicing for our office. They arrived same day and fixed it in hours. Highly recommend for any business in Bara."</p>
-              <div class="testimonial-author">
-                <div class="avatar">R</div>
-                <div>
-                  <div class="name">Local Business Owner</div>
-                  <div class="role">Jeetpur-Simara, Bara</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
       </div>
+    </section>
 
-      <!-- ================= SERVICE AREA TAB ================= -->
-      <div id="service-area" class="tab-content">
-        <div class="section-header reveal">
-          <span class="eyebrow">Coverage</span>
-          <h2>Proudly Serving Bara &amp; Beyond</h2>
-          <p>Our network covers these municipalities. Zoom in, explore, or use your location to instantly check if we cover your area.</p>
+    <section class="band section" aria-labelledby="close-h">
+      <div class="container">
+        <div class="close">
+          <div>
+            <h2 id="close-h">Tell us the address. We’ll come and look.</h2>
+            <p class="lead">Free survey, a written quote, and the same number whether it’s year one or year five.</p>
+            <div class="close__phone">
+              <a class="phone-big" href="tel:+9779802596081">
+                +977 9802 596 081
+                <svg width="64" height="18" viewBox="0 0 64 18" fill="none" aria-hidden="true">
+                  <path d="M3 16a13 13 0 0 1 13-13" stroke="var(--color-accent)" stroke-width="2.6" stroke-linecap="round"/>
+                  <path d="M3 16a24 24 0 0 1 24-24" stroke="var(--color-accent)" stroke-width="2.6" stroke-linecap="round" opacity=".6"/>
+                  <path d="M3 16a35 35 0 0 1 35-35" stroke="var(--color-accent)" stroke-width="2.6" stroke-linecap="round" opacity=".35"/>
+                  <circle cx="3" cy="16" r="2.2" fill="var(--color-accent)"/>
+                </svg>
+              </a>
+              <span class="hours">WhatsApp on this number</span>
+            </div>
+          </div>
+          <div class="close__actions">
+            <a class="btn btn--primary" href="https://wa.me/9779802596081?text=Hello%20Sajilo%20Digital%2C%20I%20would%20like%20a%20free%20site%20survey." target="_blank" rel="noopener">Chat on WhatsApp</a>
+            <a class="btn btn--outline" href="#contact" data-tab-link="contact">Request a quote</a>
+          </div>
         </div>
+      </div>
+    </section>
+  </div>
 
-        <div class="service-area-wrapper">
-          <div class="service-area-info reveal">
-            <h2 style="font-size: 1.5rem;">Our Coverage Area</h2>
-            <p style="font-size: 0.95rem;">We provide rapid response and high-quality installation services across these municipalities:</p>
-            <ul class="area-list">
-              <li>
-                <i class="fas fa-map-pin" aria-hidden="true"></i>
-                <div class="area-text">
-                  <span class="area-name">Jeetpur-Simara</span>
-                  <span class="area-type">Sub-Metropolitan City · Full Coverage</span>
-                </div>
-              </li>
-              <li>
-                <i class="fas fa-map-pin" aria-hidden="true"></i>
-                <div class="area-text">
-                  <span class="area-name">Parsagadhi Municipality</span>
-                  <span class="area-type">Municipality · Full Coverage</span>
-                </div>
-              </li>
-              <li>
-                <i class="fas fa-map-pin" aria-hidden="true"></i>
-                <div class="area-text">
-                  <span class="area-name">Sakhuwaparsauni</span>
-                  <span class="area-type">Rural Municipality · Full Coverage</span>
-                </div>
-              </li>
+  <!-- ============ SERVICES ============ -->
+  <div class="tab-content" id="services">
+    <div class="page-head container">
+      <h1>What we install.</h1>
+      <p class="lead">Security and networking done end-to-end: surveyed, quoted, installed and supported by the same local team.</p>
+    </div>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="head-block"><h2>Security</h2></div>
+        <div class="showcase">
+          <div class="showcase__text">
+            <h3 class="display-s">CCTV &amp; security systems</h3>
+            <p>HD and IP camera systems with remote viewing on your phone. We supply the cameras, run the cable neatly, configure night vision and motion alerts, and service the system even when someone else installed it.</p>
+            <div class="tags">
+              <span class="tag">HD &amp; IP camera setup</span>
+              <span class="tag">Mobile remote viewing</span>
+              <span class="tag">Night vision &amp; motion alerts</span>
+              <span class="tag">Maintenance &amp; repair</span>
+            </div>
+            <div><a class="btn btn--primary" href="#contact" data-tab-link="contact">Secure my property</a></div>
+          </div>
+          <div class="showcase__shot" style="aspect-ratio: 16 / 10;">
+            <img src="images/camera-1600.webp" srcset="images/camera-960.webp 960w, images/camera-1600.webp 1600w" sizes="(max-width: 60rem) 100vw, 55vw" width="1600" height="1067" alt="A CCTV bullet camera with infrared LEDs" loading="lazy" style="object-position: 50% 50%;">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="head-block"><h2>Networking</h2></div>
+        <div class="promises" style="grid-template-columns: repeat(3, minmax(0, 1fr));">
+          <div style="border-top:2px solid var(--color-ink);padding-top:var(--space-lg);display:grid;gap:var(--space-sm);align-content:start;">
+            <h3 style="font-size:1.375rem;font-weight:600;">Internal networking</h3>
+            <p style="font-size:0.9375rem;color:var(--color-ink-2);">Office LANs and home networks designed for the way you actually work. No dropped calls, no dead corners.</p>
+            <ul style="list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:0.9375rem;">
+              <li>Office LAN setup</li><li>Wi-Fi routing &amp; configuration</li><li>Structured cabling</li><li>Switch &amp; router configuration</li>
             </ul>
+          </div>
+          <div style="border-top:2px solid var(--color-ink);padding-top:var(--space-lg);display:grid;gap:var(--space-sm);align-content:start;">
+            <h3 style="font-size:1.375rem;font-weight:600;">External networking</h3>
+            <p style="font-size:0.9375rem;color:var(--color-ink-2);">Fibre and cable links that carry data over real distances between buildings and sites.</p>
+            <ul style="list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:0.9375rem;">
+              <li>Fibre optic cable splicing</li><li>Long-distance fibre laying</li><li>Network backbone setup</li><li>Outdoor cable management</li>
+            </ul>
+          </div>
+          <div style="border-top:2px solid var(--color-ink);padding-top:var(--space-lg);display:grid;gap:var(--space-sm);align-content:start;">
+            <h3 style="font-size:1.375rem;font-weight:600;">Short-range networking</h3>
+            <p style="font-size:0.9375rem;color:var(--color-ink-2);">Fast, compact links for nearby buildings, shops and devices: small campuses, shared compounds, local hotspots.</p>
+            <ul style="list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:0.9375rem;">
+              <li>Point-to-point wireless links</li><li>Wi-Fi access point installation</li><li>Building-to-building connections</li><li>Hotspot &amp; mesh setup</li>
+            </ul>
+          </div>
+        </div>
+        <div style="margin-top:var(--space-xl)"><a class="btn btn--primary" href="#contact" data-tab-link="contact">Get a network quote</a></div>
+      </div>
+    </section>
 
-            <div class="check-address-box">
-              <div class="box-title">
-                <i class="fas fa-location-crosshairs" aria-hidden="true"></i>
-                Check If We Cover Your Area
-              </div>
-              <div class="box-subtitle">
-                Share your location and we'll instantly tell you if you're inside our service zone.
-              </div>
-              <button type="button" class="check-btn" id="checkLocationBtn">
-                <i class="fas fa-crosshairs" aria-hidden="true"></i>
-                <span>Use My Current Location</span>
+    <section class="section section--tight">
+      <div class="container">
+        <div class="head-block"><h2>Web design &amp; development</h2></div>
+        <div class="showcase">
+          <div class="showcase__text">
+            <p>A modern, mobile-friendly website that represents your business professionally. We handle the whole chain: design, build, domain, hosting, business email, basic SEO and speed.</p>
+            <div class="tags">
+              <span class="tag">Business &amp; portfolio sites</span>
+              <span class="tag">Mobile-responsive</span>
+              <span class="tag">Domain, hosting &amp; email</span>
+              <span class="tag">SEO &amp; speed</span>
+            </div>
+            <div><a class="btn btn--primary" href="#contact" data-tab-link="contact">Build my website</a></div>
+          </div>
+          <a class="showcase__shot" href="https://btsuppliers.com.np/" target="_blank" rel="noopener" aria-label="BT Suppliers website, opened live">
+            <img src="images/btsuppliers-1440.webp" width="1440" height="900" alt="The BT Suppliers homepage we built" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--band section--tight">
+      <div class="container">
+        <div class="head-split">
+          <h2>Need something custom?</h2>
+          <p class="lead">Every site is different. Tell us what you’re trying to achieve, and we’ll design something that fits your budget and your site.</p>
+        </div>
+        <a class="btn btn--primary" href="https://wa.me/9779802596081?text=Hello%20Sajilo%20Digital%2C%20I%20have%20a%20custom%20requirement." target="_blank" rel="noopener">Talk to our team</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ WHY US ============ -->
+  <div class="tab-content" id="why-us">
+    <div class="page-head container">
+      <h1>Why the local team.</h1>
+      <p class="lead">We’re not just another installer. We’re your neighbours: a certified local team that answers the phone, shows up on time, and stands behind every cable and code we deliver.</p>
+    </div>
+
+    <section class="section section--tight">
+      <div class="container">
+        <h2 class="visually-hidden">Six reasons to choose Sajilo Digital</h2>
+        <ul class="promises">
+          <li><h3>Fast local support</h3><p>Based in Jeetpur-Simara. When something needs attention we’re minutes away, not hours or days.</p></li>
+          <li><h3>Certified technicians</h3><p>Trained in fibre splicing, structured cabling, HD/IP camera systems and web design, done right the first time.</p></li>
+          <li><h3>Advanced security tech</h3><p>HD and IP cameras with night vision, motion alerts and live mobile viewing, from anywhere in the world.</p></li>
+          <li><h3>Transparent pricing</h3><p>Free site survey, a clear written quote, and no hidden charges. You approve everything before we lift a tool.</p></li>
+          <li><h3>Warranty-backed work</h3><p>Every installation comes with a written warranty and real after-sales support. We don’t disappear after handover.</p></li>
+          <li><h3>Genuine branded equipment</h3><p>Sourced only from authorised distributors. No refurbished parts, no shortcuts, no nasty surprises.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="head-split">
+          <h2>How we work</h2>
+          <p class="lead">Four steps from your first call to final handover.</p>
+        </div>
+        <ol class="steps">
+          <li><h3>Free consultation</h3><p>Call or WhatsApp us and describe what you need. We advise honestly, even if it means a smaller job.</p></li>
+          <li><h3>Site survey &amp; quote</h3><p>We visit, assess the layout, and hand you a clear written quote with no hidden extras.</p></li>
+          <li><h3>Professional installation</h3><p>Certified technicians install everything with neat cabling and configure it end to end.</p></li>
+          <li><h3>After-sales support</h3><p>We hand over with a walkthrough, a warranty, and a support line you can actually reach.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--band">
+      <div class="container">
+        <div class="head-split">
+          <h2>What you get, and what you often don’t</h2>
+          <p class="lead">The difference usually shows up after the invoice, not on it.</p>
+        </div>
+        <table class="compare">
+          <thead>
+            <tr><th scope="col">What you get with us</th><th scope="col" class="us">Sajilo Digital</th><th scope="col">Typical provider</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Site survey</th><td class="yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Free, with a written quote</td><td class="no"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>Paid, or skipped</td></tr>
+            <tr><th scope="row">Technicians</th><td class="yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Certified and trained</td><td class="no"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>Untrained or casual labour</td></tr>
+            <tr><th scope="row">Equipment</th><td class="yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Genuine branded stock only</td><td class="no"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>Mixed or refurbished parts</td></tr>
+            <tr><th scope="row">Warranty</th><td class="yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Written, on every install</td><td class="no"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>Little to no support</td></tr>
+            <tr><th scope="row">When you call</th><td class="yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Same-day on-site visit</td><td class="no"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>Delayed or no response</td></tr>
+            <tr><th scope="row">CCTV remote viewing</th><td class="yes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Set up on your phone</td><td class="no"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>Basic recording only</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="head-block">
+          <h2>Our promise to you</h2>
+          <p class="lead">No pressure, no hidden costs, no cut corners. Just honest work from a team that lives in the same community you do.</p>
+        </div>
+        <div class="tags" style="gap:10px;">
+          <span class="tag">Free site survey</span><span class="tag">Written warranty</span><span class="tag">No hidden charges</span><span class="tag">Same-day response</span><span class="tag">Genuine equipment</span>
+        </div>
+        <div style="margin-top:var(--space-xl);display:flex;gap:var(--space-sm);flex-wrap:wrap;">
+          <a class="btn btn--primary" href="#contact" data-tab-link="contact">Request a free quote</a>
+          <a class="btn btn--outline" href="https://wa.me/9779802596081?text=Hello%20Sajilo%20Digital%2C%20I%20would%20like%20to%20know%20more%20about%20your%20services." target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ ABOUT ============ -->
+  <div class="tab-content" id="about">
+    <div class="page-head container">
+      <h1>Your local security &amp; networking partner.</h1>
+    </div>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="about-split">
+          <div class="about-split__text">
+            <p>Sajilo Digital Communication was founded with a simple mission: to simplify security and connectivity for the people of Bara and the surrounding region. From Jeetpur-Simara, we understand the local challenges better than anyone else.</p>
+            <p>A homeowner who needs reliable CCTV, or a business that needs its network to stay up: we close the gap between you and the technology, and stand behind the work long after handover.</p>
+            <dl class="ledger">
+              <div><dt>Locally owned</dt><dd>Operated from Jeetpur-Simara</dd></div>
+              <div><dt>Response</dt><dd>Same-day on-site visits</dd></div>
+              <div><dt>Guarantee</dt><dd>Warranty-backed installs</dd></div>
+              <div><dt>Coverage</dt><dd>Three municipalities across Bara</dd></div>
+            </dl>
+          </div>
+          <figure class="about-split__frame" data-slot="shop" data-alt="Your office or shopfront in Jeetpur-Simara, or the team at work">
+            <img src="images/crew-1280.webp" width="1536" height="1024" alt="A technician installing a CCTV camera on a shopfront in the local bazaar" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <figure class="street-band" data-slot="town" data-alt="A wide photo of the bazaar street where your customers work">
+          <img src="images/street-1536.webp" srcset="images/street-960.webp 960w, images/street-1536.webp 1536w" sizes="100vw" width="1536" height="1024" alt="A bazaar street in a small Nepali town at golden hour" loading="lazy">
+          <figcaption class="street-band__plate">
+            <b>This is our street.</b>
+            <p>Jeetpur-Simara-7, Jeetpur Tedha Road. Minutes from most of the shops, homes and offices we wire.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="head-block"><h2>Where to find us</h2></div>
+        <dl class="ledger">
+          <div><dt>Address</dt><dd>Sajilo Digital Communication, Jeetpur-Simara-7, Jeetpur Tedha Road, Bara, Nepal</dd></div>
+          <div><dt>Phone &amp; WhatsApp</dt><dd><a href="tel:+9779802596081">+977 9802 596 081</a></dd></div>
+          <div><dt>Email</dt><dd><a href="/cdn-cgi/l/email-protection#b7c4d3d485878f86f7d0dad6dedb99d4d8da"><span class="__cf_email__" data-cfemail="86f5e2e5b4b6beb7c6e1ebe7efeaa8e5e9eb">[email&#160;protected]</span></a></dd></div>
+          </dl>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ CLIENTS ============ -->
+  <div class="tab-content" id="clients">
+    <div class="page-head container">
+      <h1>Our valued clients.</h1>
+      <p class="lead">Businesses and institutions across Bara trust us for reliable security, networking and web design.</p>
+    </div>
+
+    <section class="section section--tight">
+      <div class="container">
+        <h2 class="visually-hidden">Client list</h2>
+        <ul style="list-style:none;margin:0;padding:0;border-top:var(--rule-hair) solid var(--color-rule);">
+          <li class="client-row">
+            <div>
+              <h3>BT Suppliers</h3>
+              <p class="client-row__place">btsuppliers.com.np</p>
+            </div>
+            <div class="tags"><span class="tag tag--note">Website we built</span><span class="tag">Web design</span><span class="tag">Development</span><span class="tag">Responsive</span><span class="tag">SEO setup</span></div>
+            <a class="link-arrow" href="https://btsuppliers.com.np/" target="_blank" rel="noopener">Visit live site
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+          </li>
+          <li class="client-row">
+            <div>
+              <h3>Anmol Sweets</h3>
+              <p class="client-row__place">Jeetpur, Bara</p>
+            </div>
+            <div class="tags"><span class="tag">Outlet</span><span class="tag">Factory</span><span class="tag">CCTV</span><span class="tag">Networking</span></div>
+            <span></span>
+          </li>
+          <li class="client-row">
+            <div>
+              <h3>Binod Line Hotel</h3>
+              <p class="client-row__place">Jeetpur, Bara</p>
+            </div>
+            <div class="tags"><span class="tag">CCTV</span><span class="tag">Networking</span></div>
+            <span></span>
+          </li>
+          <li class="client-row">
+            <div>
+              <h3>Ghimire General tatha Dudh Dairy Pasal</h3>
+              <p class="client-row__place">Jeetpur-Simara-7, Jeetpur Tedha Road, Bara</p>
+            </div>
+            <div class="tags"><span class="tag">CCTV</span><span class="tag">Networking</span><span class="tag tag--note">Authorised point of sale</span></div>
+            <span></span>
+          </li>
+        </ul>
+        <p style="margin-top:var(--space-lg);color:var(--color-muted);font-size:0.9375rem;">…and many more local businesses, homes and offices across the region.</p>
+      </div>
+    </section>
+
+    <section class="section section--band section--tight">
+      <div class="container">
+        <div class="head-split">
+          <h2>What our clients say</h2>
+          <p class="lead">Real feedback from customers in Bara.</p>
+        </div>
+        <ul class="quotes">
+          <li>
+            <blockquote>“Excellent CCTV installation service. The clarity is superb and we can monitor everything from our phones. Very professional team.”</blockquote>
+            <footer><strong>Business Owner</strong><br>Jeetpur, Bara</footer>
+          </li>
+          <li>
+            <blockquote>“Our office network was always dropping. Since Sajilo Digital set up our internal networking, we haven’t had a single issue. Fast and reliable.”</blockquote>
+            <footer><strong>Hotel Manager</strong><br>Jeetpur, Bara</footer>
+          </li>
+          <li>
+            <blockquote>“Needed urgent fibre splicing for our office. They arrived the same day and fixed it in hours. Highly recommend for any business in Bara.”</blockquote>
+            <footer><strong>Local Business Owner</strong><br>Jeetpur-Simara, Bara</footer>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ SERVICE AREA ============ -->
+  <div class="tab-content" id="service-area">
+    <div class="page-head container">
+      <h1>Proudly serving Bara &amp; beyond.</h1>
+      <p class="lead">Rapid response and quality installation across these municipalities. Check your own location below.</p>
+    </div>
+
+    <section class="section section--tight">
+      <div class="container">
+        <ul class="areas">
+          <li><b>Jeetpur-Simara</b><span>Sub-Metropolitan City · full coverage</span></li>
+          <li><b>Parsagadhi</b><span>Municipality · full coverage</span></li>
+          <li><b>Sakhuwaparsauni</b><span>Rural Municipality · full coverage</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="checker">
+          <div class="checker__panel">
+            <h2 style="font-size:1.625rem;line-height:1.15;">Check if we cover your area</h2>
+            <p style="font-size:0.9375rem;color:var(--color-ink-2);">Share your location and we’ll tell you instantly whether you’re inside our service zone.</p>
+            <div>
+              <button class="btn btn--primary" type="button" id="checkLocationBtn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3"/><path d="M12 19v3"/><path d="M2 12h3"/><path d="M19 12h3"/><circle cx="12" cy="12" r="8"/></svg>
+                Use my current location
               </button>
-              <div class="location-result" id="locationResult"></div>
             </div>
+            <div class="checker__result" id="locationResult" aria-live="polite"></div>
           </div>
-
-          <div class="service-area-map reveal delay-1">
-            <iframe
-              src="https://maps.google.com/maps?q=27.150722,84.968472&z=14&output=embed"
-              allowfullscreen=""
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              title="Sajilo Digital Communication Office Location">
-            </iframe>
-
-            <div class="map-legend">
-              <div class="legend-title">Map Legend</div>
-              <div class="legend-item"><span class="legend-dot covered"></span> Covered Area</div>
-              <div class="legend-item"><span class="legend-dot"></span> Office Location</div>
-              <div class="legend-item"><span class="legend-dot you"></span> Your Location</div>
-            </div>
+          <div class="map-frame">
+            <iframe src="https://maps.google.com/maps?q=27.150722,84.968472&z=13&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of our office at Jeetpur-Simara, Bara"></iframe>
           </div>
         </div>
       </div>
+    </section>
 
-      <!-- ================= CONTACT TAB ================= -->
-      <div id="contact" class="tab-content">
-        <div class="section-header reveal">
-          <span class="eyebrow">Get in Touch</span>
-          <h2>Let's Secure & Connect Your Space</h2>
-          <p>Fill out the form or reach us directly — we usually respond within a few hours.</p>
+    <section class="section section--band section--tight">
+      <div class="container">
+        <div class="head-split">
+          <h2>Outside the map?</h2>
+          <p class="lead">We’re expanding. Tell us where you are and we’ll check manually; often we can still reach you.</p>
         </div>
+        <a class="btn btn--primary" href="https://wa.me/9779802596081?text=Hello%20Sajilo%20Digital%2C%20I%20am%20outside%20your%20coverage%20area.%20Can%20you%20check%20if%20you%20can%20cover%20me%3F" target="_blank" rel="noopener">Ask about my area</a>
+      </div>
+    </section>
+  </div>
 
+  <!-- ============ CONTACT ============ -->
+  <div class="tab-content" id="contact">
+    <div class="page-head container">
+      <h1>Let’s secure your space.</h1>
+      <p class="lead">Fill the form or reach us directly. We usually respond within a few hours.</p>
+    </div>
+
+    <section class="section section--tight">
+      <div class="container">
         <div class="contact-grid">
-          <div class="contact-form reveal">
-            <h2>Request a Service</h2>
-            <form action="https://formsubmit.co/sdc2081@gmail.com" method="POST">
-              <input type="hidden" name="_captcha" value="false">
-              <input type="hidden" name="_subject" value="New Service Request from SDC Website">
-              <label for="name">Your Name</label>
-              <input type="text" id="name" name="name" placeholder="Your Name" required>
-              <label for="phone">Phone Number</label>
-              <input type="tel" id="phone" name="phone" placeholder="Phone Number" required>
-              <label for="service">Select Service</label>
+          <form class="form-card" action="https://formsubmit.co/sdc2081@gmail.com" method="POST">
+            <h2 style="font-size:1.625rem;">Request a service</h2>
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_subject" value="New Service Request from SDC Website">
+            <input type="hidden" name="_next" value="https://sajilodigitalcommunication.com.np/#contact">
+            <div class="field">
+              <label for="name">Your name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" required>
+            </div>
+            <div class="field">
+              <label for="service">What do you need?</label>
               <select id="service" name="service" required>
-                <option value="">Select Service</option>
-                <option value="CCTV & Security Systems">CCTV & Security Systems</option>
-                <option value="Internal Networking">Internal Networking</option>
-                <option value="External Networking">External Networking</option>
-                <option value="Short Range Networking">Short Range Networking</option>
-                <option value="Web Designing & Development">Web Designing & Development</option>
-                <option value="Other">Other</option>
+                <option value="">Select a service</option>
+                <option>CCTV &amp; Security Systems</option>
+                <option>Internal Networking</option>
+                <option>External Networking</option>
+                <option>Short Range Networking</option>
+                <option>Web Designing &amp; Development</option>
+                <option>Other</option>
               </select>
-              <label for="message">Your Message</label>
-              <textarea id="message" name="message" placeholder="Your Message" rows="4" required></textarea>
-              <button type="submit" class="btn btn-primary">Send Request</button>
-            </form>
-          </div>
+            </div>
+            <div class="field">
+              <label for="message">Your message</label>
+              <textarea id="message" name="message" placeholder="Where is the site, and what would you like installed?"></textarea>
+            </div>
+            <button class="btn btn--primary" type="submit">Send request</button>
+          </form>
 
-          <div class="contact-info reveal delay-1">
-            <h2>Get In Touch</h2>
-
-            <p class="info-line">
-              <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
-              <span class="info-text">
-                <a href="https://maps.app.goo.gl/zeB4phcyRMS6dRZX6" target="_blank" rel="noopener" class="location-link">
-                  Sajilo Digital Communication
-                </a>
-                <a href="https://maps.app.goo.gl/zeB4phcyRMS6dRZX6" target="_blank" rel="noopener" class="maps-sublink">
-                  <i class="fas fa-external-link-alt" aria-hidden="true"></i> View on Google Maps
-                </a>
-              </span>
-            </p>
-
-            <p class="info-line"><i class="fas fa-envelope" aria-hidden="true"></i> sdc2081@gmail.com</p>
-
-            <div class="contact-action-list">
-              <a href="https://m.me/61591655874726" target="_blank" rel="noopener" class="contact-action fb">
-                <span class="action-icon"><i class="fab fa-facebook-f" aria-hidden="true"></i></span>
-                <span class="action-text">
-                  <span class="label">Connect on Facebook</span>
-                  <span class="value">Send us a message</span>
-                </span>
-                <i class="fas fa-arrow-right action-arrow" aria-hidden="true"></i>
+          <div>
+            <h2 style="font-size:1.625rem;margin-bottom:var(--space-md);">Get in touch</h2>
+            <div class="contact-list">
+              <a href="tel:+9779802596081">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span><span class="k">Call us now</span><span class="v">+977 9802 596 081</span></span>
+                <svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
               </a>
-
-              <a href="https://wa.me/9779802596081?text=Hello%20Sajilo%20Digital%2C%20I%20would%20like%20to%20inquire%20about%20your%20services." target="_blank" rel="noopener" class="contact-action wa">
-                <span class="action-icon"><i class="fab fa-whatsapp" aria-hidden="true"></i></span>
-                <span class="action-text">
-                  <span class="label">Chat on WhatsApp</span>
-                  <span class="value">+977 9802596081</span>
-                </span>
-                <i class="fas fa-arrow-right action-arrow" aria-hidden="true"></i>
+              <a href="https://wa.me/9779802596081?text=Hello%20Sajilo%20Digital%2C%20I%20would%20like%20to%20inquire%20about%20your%20services." target="_blank" rel="noopener">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.94L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.09.89.9-3-.2-.31a8.2 8.2 0 1 1 6.87 3.75Zm4.5-6.14c-.25-.12-1.47-.72-1.7-.8-.22-.09-.39-.13-.55.12-.16.25-.63.8-.77.96-.14.16-.28.18-.53.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.38.1-.5.11-.1.25-.28.37-.42.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.34-.76-1.83-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.02 0 1.2.87 2.35 1 2.51.12.17 1.71 2.61 4.15 3.66.58.25 1.03.4 1.39.51.58.19 1.11.16 1.53.1.47-.07 1.47-.6 1.68-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
+                <span><span class="k">Chat on WhatsApp</span><span class="v">+977 9802 596 081</span></span>
+                <svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
               </a>
-
-              <a href="tel:+9779802596081" class="contact-action call">
-                <span class="action-icon"><i class="fas fa-phone" aria-hidden="true"></i></span>
-                <span class="action-text">
-                  <span class="label">Call Us Now</span>
-                  <span class="value">+977 9802596081</span>
-                </span>
-                <i class="fas fa-arrow-right action-arrow" aria-hidden="true"></i>
+              <a href="/cdn-cgi/l/email-protection#82f1e6e1b0b2bab3c2e5efe3ebeeace1edef">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span><span class="k">Send an email</span><span class="v"><span class="__cf_email__" data-cfemail="1665727524262e2756717b777f7a3875797b">[email&#160;protected]</span></span></span>
+                <svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
               </a>
-
-              <a href="mailto:sdc2081@gmail.com" class="contact-action email">
-                <span class="action-icon"><i class="fas fa-envelope" aria-hidden="true"></i></span>
-                <span class="action-text">
-                  <span class="label">Send an Email</span>
-                  <span class="value">sdc2081@gmail.com</span>
-                </span>
-                <i class="fas fa-arrow-right action-arrow" aria-hidden="true"></i>
+              <a href="https://maps.google.com/?q=27.150722,84.968472" target="_blank" rel="noopener">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span><span class="k">Find us</span><span class="v">Jeetpur-Simara-7, Jeetpur Tedha Road, Bara</span></span>
+                <svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
               </a>
             </div>
+            <p class="field__help" style="margin-top:var(--space-md);">Open every day from 7am to 9pm.</p>
           </div>
         </div>
       </div>
+    </section>
 
-    </div>
-  </main>
-
-  <!-- ===== FOOTER ===== -->
-  <footer class="footer">
-    <div class="container">
-      <p>© <span id="year"></span> Sajilo Digital Communication. All rights reserved.</p>
-      <p>Security • Networking • Peace of Mind.</p>
-    </div>
-  </footer>
-
-  <!-- ===== BACK TO TOP ===== -->
-  <button class="back-to-top" id="backToTop" aria-label="Back to top">
-    <i class="fas fa-arrow-up" aria-hidden="true"></i>
-  </button>
-
-  <!-- ===== FLOATING WHATSAPP ===== -->
-  <a href="https://wa.me/9779802596081?text=Hello%20Sajilo%20Digital%2C%20I%20would%20like%20to%20inquire%20about%20your%20services." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-    <i class="fab fa-whatsapp" aria-hidden="true"></i>
-  </a>
-
-  <!-- ===== SCRIPTS ===== -->
-  <script>
-    // ============================================================
-    // PAGE LOADER
-    // ============================================================
-    window.addEventListener('load', () => {
-      setTimeout(() => {
-        document.getElementById('pageLoader').classList.add('hidden');
-      }, 400);
-    });
-
-    // ============================================================
-    // DYNAMIC YEAR
-    // ============================================================
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    // ============================================================
-    // HEADER SCROLL + BACK TO TOP
-    // ============================================================
-    const header = document.getElementById('siteHeader');
-    const backToTop = document.getElementById('backToTop');
-
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 40) header.classList.add('scrolled');
-      else header.classList.remove('scrolled');
-
-      if (window.scrollY > 500) backToTop.classList.add('show');
-      else backToTop.classList.remove('show');
-    });
-
-    backToTop.addEventListener('click', () => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-
-    // ============================================================
-    // TAB SWITCHER
-    // ============================================================
-    function switchTab(tabId, event) {
-      if (event) event.preventDefault();
-
-      document.querySelectorAll('.tab-link').forEach(link => {
-        link.classList.remove('active');
-        link.removeAttribute('aria-current');
-        if (link.getAttribute('data-tab') === tabId) {
-          link.classList.add('active');
-          link.setAttribute('aria-current', 'page');
-        }
-      });
-
-      document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
-      const selected = document.getElementById(tabId);
-      if (selected) selected.classList.add('active');
-
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-
-      runCounters();
-
-      if (tabId === 'home') {
-        startTyping();
-      }
-
-      setTimeout(revealVisible, 100);
-    }
-
-    // ============================================================
-    // FAQ
-    // ============================================================
-    function toggleFaq(el) {
-      const item = el.parentElement;
-      const isOpen = item.classList.toggle('open');
-      el.setAttribute('aria-expanded', isOpen);
-    }
-
-    // ============================================================
-    // COUNTERS
-    // ============================================================
-    function runCounters() {
-      const counters = document.querySelectorAll('.stat-number, .ws-number');
-      counters.forEach(counter => {
-        if (counter.dataset.done === '1') return;
-        if (!counter.hasAttribute('data-target')) return;
-
-        const target = parseFloat(counter.getAttribute('data-target'));
-        if (isNaN(target)) return;
-
-        const rect = counter.getBoundingClientRect();
-        const inViewport = rect.top < window.innerHeight && rect.bottom > 0;
-        if (!inViewport) return;
-
-        counter.dataset.done = '1';
-
-        const suffix = counter.getAttribute('data-suffix') || '';
-        const isDecimal = !Number.isInteger(target);
-        let current = 0;
-        const steps = 70;
-        const step = target / steps;
-
-        const update = () => {
-          current += step;
-          if (current >= target) {
-            counter.textContent = (isDecimal ? target.toFixed(1) : target) + suffix;
-          } else {
-            counter.textContent = (isDecimal ? current.toFixed(1) : Math.floor(current)) + suffix;
-            requestAnimationFrame(update);
-          }
-        };
-        update();
-      });
-    }
-
-    // ============================================================
-    // TYPED TEXT
-    // ============================================================
-    const typedEl = document.getElementById('typedText');
-    const phrases = ['Protected.', 'Connected.', 'Monitored.', 'Simplified.'];
-    let phraseIndex = 0, charIndex = 0, deleting = false;
-
-    function startTyping() {
-      if (!typedEl) return;
-      if (typedEl.dataset.running === '1') return;
-      typedEl.dataset.running = '1';
-      typeLoop();
-    }
-
-    function typeLoop() {
-      const current = phrases[phraseIndex];
-      if (!deleting) {
-        typedEl.textContent = current.substring(0, charIndex + 1);
-        charIndex++;
-        if (charIndex === current.length) {
-          deleting = true;
-          setTimeout(typeLoop, 1600);
-          return;
-        }
-        setTimeout(typeLoop, 90);
-      } else {
-        typedEl.textContent = current.substring(0, charIndex - 1);
-        charIndex--;
-        if (charIndex === 0) {
-          deleting = false;
-          phraseIndex = (phraseIndex + 1) % phrases.length;
-          setTimeout(typeLoop, 400);
-          return;
-        }
-        setTimeout(typeLoop, 45);
-      }
-    }
-
-    // ============================================================
-    // SCROLL REVEAL
-    // ============================================================
-    let revealObserver;
-    if ('IntersectionObserver' in window) {
-      revealObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('revealed');
-            revealObserver.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
-    }
-
-    function observeReveals() {
-      document.querySelectorAll('.reveal:not(.revealed)').forEach(el => {
-        if (revealObserver) revealObserver.observe(el);
-        else el.classList.add('revealed');
-      });
-    }
-
-    function revealVisible() {
-      document.querySelectorAll('.tab-content.active .reveal:not(.revealed)').forEach(el => {
-        const rect = el.getBoundingClientRect();
-        if (rect.top < window.innerHeight - 60) el.classList.add('revealed');
-      });
-      observeReveals();
-    }
-
-    // ============================================================
-    // GEOLOCATION
-    // ============================================================
-    const SERVICE_ZONE = {
-      minLat: 26.95, maxLat: 27.35,
-      minLng: 84.80, maxLng: 85.15,
-      centerLat: 27.150722, centerLng: 84.968472,
-      maxDistanceKm: 25
-    };
-
-    const checkBtn = document.getElementById('checkLocationBtn');
-    const resultBox = document.getElementById('locationResult');
-
-    if (checkBtn) checkBtn.addEventListener('click', checkMyAddress);
-
-    function checkMyAddress() {
-      if (!navigator.geolocation) {
-        showResult('error', 'Location Not Supported',
-          'Your browser does not support location services. Please call or WhatsApp us to check your area.',
-          null, true);
-        return;
-      }
-      setLoading(true);
-      navigator.geolocation.getCurrentPosition(
-        onLocationSuccess, onLocationError,
-        { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 }
-      );
-    }
-
-    function setLoading(isLoading) {
-      if (isLoading) {
-        checkBtn.disabled = true;
-        checkBtn.innerHTML = '<i class="fas fa-spinner" aria-hidden="true"></i><span>Checking your location…</span>';
-      } else {
-        checkBtn.disabled = false;
-        checkBtn.innerHTML = '<i class="fas fa-crosshairs" aria-hidden="true"></i><span>Use My Current Location</span>';
-      }
-    }
-
-    function onLocationSuccess(position) {
-      setLoading(false);
-      const lat = position.coords.latitude;
-      const lng = position.coords.longitude;
-      const accuracy = Math.round(position.coords.accuracy);
-
-      const inBoundingBox =
-        lat >= SERVICE_ZONE.minLat && lat <= SERVICE_ZONE.maxLat &&
-        lng >= SERVICE_ZONE.minLng && lng <= SERVICE_ZONE.maxLng;
-
-      const distanceKm = haversineKm(lat, lng, SERVICE_ZONE.centerLat, SERVICE_ZONE.centerLng);
-      const coordsHtml = `<div class="coords">📍 ${lat.toFixed(5)}, ${lng.toFixed(5)} (±${accuracy}m)</div>`;
-
-      if (inBoundingBox && distanceKm <= SERVICE_ZONE.maxDistanceKm) {
-        showResult('success', 'Great News — You\'re Covered! 🎉',
-          `Your location (${distanceKm.toFixed(1)} km from our office) is inside our service area. We can install CCTV or networking at your address. Tap below to request a free site visit.`,
-          coordsHtml, false,
-          { label: 'Request Free Site Visit', url: '#', onclick: "switchTab('contact', event); return false;" });
-      } else if (distanceKm <= SERVICE_ZONE.maxDistanceKm + 10) {
-        showResult('warning', 'Just Outside Our Zone',
-          `You're about ${distanceKm.toFixed(1)} km from our office. You may be at the edge of coverage — contact us and we'll check manually.`,
-          coordsHtml, false,
-          { label: 'Ask About My Area',
-            url: 'https://wa.me/9779802596081?text=Hello%20Sajilo%20Digital%2C%20I%20am%20located%20just%20outside%20your%20service%20area.%20Can%20you%20check%20if%20you%20can%20cover%20me%3F',
-            external: true });
-      } else {
-        showResult('warning', 'Outside Our Current Coverage',
-          `Your location is approximately ${distanceKm.toFixed(1)} km from our office — currently outside our service zone. We're expanding, so reach out and we'll let you know when we arrive.`,
-          coordsHtml, false,
-          { label: 'Notify Me When Available',
-            url: 'https://wa.me/9779802596081?text=Hello%20Sajilo%20Digital%2C%20I%20am%20outside%20your%20coverage%20area.%20Please%20notify%20me%20when%20service%20is%20available%20in%20my%20area.',
-            external: true });
-      }
-    }
-
-    function onLocationError(error) {
-      setLoading(false);
-      let title = 'Location Unavailable';
-      let message = '';
-      let action = null;
-
-      switch (error.code) {
-        case error.PERMISSION_DENIED:
-          title = 'Location Permission Denied';
-          message = 'You declined location access. You can still contact us directly — we\'ll check your address manually.';
-          action = { label: 'Ask Us to Check Manually',
-            url: 'https://wa.me/9779802596081?text=Hello%20Sajilo%20Digital%2C%20please%20check%20if%20my%20address%20is%20covered.',
-            external: true };
-          break;
-        case error.POSITION_UNAVAILABLE:
-          title = 'Location Not Available';
-          message = 'We couldn\'t determine your location. This can happen indoors or without GPS. Try again or contact us directly.';
-          action = { label: 'Contact Us on WhatsApp',
-            url: 'https://wa.me/9779802596081?text=Hello%20Sajilo%20Digital%2C%20I%20want%20to%20check%20my%20area.',
-            external: true };
-          break;
-        case error.TIMEOUT:
-          title = 'Request Timed Out';
-          message = 'The location request took too long. Please try again or reach out to us on WhatsApp.';
-          action = { label: 'Try Again', url: '#', onclick: 'checkMyAddress(); return false;' };
-          break;
-        default:
-          message = 'Something went wrong while getting your location. Please contact us directly.';
-          action = { label: 'Contact Us', url: 'https://wa.me/9779802596081', external: true };
-      }
-      showResult('error', title, message, null, false, action);
-    }
-
-    function showResult(type, title, message, coordsHtml, isError, action) {
-      resultBox.className = 'location-result show ' + type;
-      let actionHtml = '';
-      if (action) {
-        if (action.onclick) {
-          actionHtml = `<a href="${action.url}" class="result-action" onclick="${action.onclick}">
-                          ${action.label} <i class="fas fa-arrow-right" aria-hidden="true"></i>
-                        </a>`;
-        } else if (action.external) {
-          actionHtml = `<a href="${action.url}" target="_blank" rel="noopener" class="result-action">
-                          ${action.label} <i class="fas fa-external-link-alt" aria-hidden="true"></i>
-                        </a>`;
-        } else {
-          actionHtml = `<a href="${action.url}" class="result-action">
-                          ${action.label} <i class="fas fa-arrow-right" aria-hidden="true"></i>
-                        </a>`;
-        }
-      }
-      const iconMap = { success: 'fa-check-circle', warning: 'fa-exclamation-triangle', error: 'fa-times-circle' };
-      resultBox.innerHTML = `
-        <div class="result-head">
-          <i class="fas ${iconMap[type]}" aria-hidden="true"></i>
-          ${title}
+    <section class="section section--tight">
+      <div class="container">
+        <div class="head-block"><h2>Before you call</h2></div>
+        <div class="faq">
+          <details><summary>How fast can you install CCTV at my home?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg></summary><p>For most areas in Jeetpur-Simara, Parsagadhi and Sakhuwaparsauni we can complete CCTV installation within 24 to 48 hours of your request. Just call or WhatsApp us at +977 9802596081.</p></details>
+          <details><summary>Do you provide networking for offices?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg></summary><p>Yes. We design and set up internal office networks, Wi-Fi routing, structured cabling and external fibre connections, plus short-range links between nearby buildings or devices.</p></details>
+          <details><summary>Do you provide CCTV cameras with mobile viewing?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg></summary><p>Yes. All our CCTV installations come with mobile remote viewing so you can monitor your home or business from anywhere using your smartphone.</p></details>
+          <details><summary>What is short-range networking and where is it used?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg></summary><p>Short-range networking connects devices or buildings that are close together: linking two nearby shops, extending Wi-Fi across a compound, or creating a local hotspot. It’s fast, reliable and cost-effective for compact areas.</p></details>
+          <details><summary>What areas do you serve?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg></summary><p>We serve the entire Jeetpur-Simara Sub-Metropolitan City, Parsagadhi Municipality and Sakhuwaparsauni Rural Municipality. Check the Service Area tab to place yourself on the map.</p></details>
+          <details><summary>Do you offer maintenance for existing CCTV systems?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg></summary><p>Absolutely. We service and repair CCTV systems even if they were installed by someone else, and we offer routine maintenance contracts for businesses.</p></details>
         </div>
-        <div>${message}</div>
-        ${coordsHtml || ''}
-        ${actionHtml}
-      `;
-    }
+      </div>
+    </section>
+  </div>
 
-    function haversineKm(lat1, lng1, lat2, lng2) {
-      const R = 6371;
-      const dLat = (lat2 - lat1) * Math.PI / 180;
-      const dLng = (lng2 - lng1) * Math.PI / 180;
-      const a =
-        Math.sin(dLat / 2) * Math.sin(dLat / 2) +
-        Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
-        Math.sin(dLng / 2) * Math.sin(dLng / 2);
-      const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
-      return R * c;
-    }
+</main>
 
-    // ============================================================
-    // INIT
-    // ============================================================
-    window.addEventListener('load', () => {
-      runCounters();
-      startTyping();
-      revealVisible();
+<footer class="site-foot">
+  <div class="container site-foot__in">
+    <div class="site-foot__mast">
+      <div>
+        <p class="site-foot__wordmark">Sajilo Digital Communication</p>
+        <p class="site-foot__tag" style="margin-top:var(--space-sm);">Security. Networking. Peace of mind.</p>
+      </div>
+      <a class="foot-top" href="#home" data-tab-link="home">Back to top</a>
+    </div>
+    <div class="site-foot__cols">
+      <div>
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="#home" data-tab-link="home">Home</a></li>
+          <li><a href="#services" data-tab-link="services">Services</a></li>
+          <li><a href="#why-us" data-tab-link="why-us">Why us</a></li>
+          <li><a href="#about" data-tab-link="about">About</a></li>
+          <li><a href="#clients" data-tab-link="clients">Clients</a></li>
+          <li><a href="#service-area" data-tab-link="service-area">Service area</a></li>
+          <li><a href="#contact" data-tab-link="contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+9779802596081">+977 9802 596 081</a></li>
+          <li><a href="https://wa.me/9779802596081" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="/cdn-cgi/l/email-protection#a9dacdca9b999198e9cec4c8c0c587cac6c4"><span class="__cf_email__" data-cfemail="3241565100020a0372555f535b5e1c515d5f">[email&#160;protected]</span></a></li>
+          <li><span>Jeetpur-Simara-7, Jeetpur Tedha Road, Bara, Nepal</span></li>
+          
+        </ul>
+      </div>
+      <div>
+        <h3>We install</h3>
+        <ul>
+          <li><a href="#services" data-tab-link="services">CCTV &amp; security</a></li>
+          <li><a href="#services" data-tab-link="services">Internal networking</a></li>
+          <li><a href="#services" data-tab-link="services">External networking</a></li>
+          <li><a href="#services" data-tab-link="services">Short-range networking</a></li>
+          <li><a href="#services" data-tab-link="services">Web design</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-foot__legal">
+      <span>© <span id="year">2026</span> Sajilo Digital Communication</span>
+      <span>Website by Sajilo Digital.</span>
+    </div>
+  </div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+  // ------------------------------------------------------------------
+  // Tabs, hash-routed so every page can be linked and shared
+  // ------------------------------------------------------------------
+  const TABS = ['home','services','why-us','about','clients','service-area','contact'];
+  const contents = document.querySelectorAll('.tab-content');
+
+  function currentTab() {
+    const h = location.hash.replace('#', '');
+    return TABS.includes(h) ? h : 'home';
+  }
+
+  function showTab(id, { scroll = true } = {}) {
+    contents.forEach(c => c.hidden = c.id !== id);
+    document.querySelectorAll('[data-tab-link]').forEach(a => {
+      const is = a.getAttribute('data-tab-link') === id;
+      if (a.closest('.site-bar') || a.closest('.mobile-panel')) {
+        if (is) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+      }
     });
-    window.addEventListener('scroll', revealVisible, { passive: true });
-    window.addEventListener('scroll', runCounters, { passive: true });
-  </script>
+    document.body.classList.remove('mobile-open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    if (scroll) window.scrollTo({ top: 0, behavior: 'instant' });
+    if (id === 'home') startHeroReveal();
+  }
 
-</body>
+  window.addEventListener('hashchange', () => showTab(currentTab()));
+  document.querySelectorAll('[data-tab-link]').forEach(a => {
+    a.addEventListener('click', e => {
+      const id = a.getAttribute('data-tab-link');
+      if (location.hash.replace('#','') === id) { e.preventDefault(); showTab(id); }
+    });
+  });
+
+  // ------------------------------------------------------------------
+  // Mobile menu
+  // ------------------------------------------------------------------
+  const menuBtn = document.getElementById('menuBtn');
+  menuBtn.addEventListener('click', () => {
+    const open = document.body.classList.toggle('mobile-open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && document.body.classList.contains('mobile-open')) {
+      document.body.classList.remove('mobile-open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.focus();
+    }
+  });
+
+  // ------------------------------------------------------------------
+  // One reveal
+  // ------------------------------------------------------------------
+  function startHeroReveal() {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+    }), { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('[data-reveal]:not(.is-in)').forEach(el => io.observe(el));
+  }
+
+  // ------------------------------------------------------------------
+  // Service-area checker (bounding box + distance from the office)
+  // ------------------------------------------------------------------
+  const ZONE = { minLat: 26.95, maxLat: 27.35, minLng: 84.80, maxLng: 85.15, lat: 27.150722, lng: 84.968472, maxKm: 25 };
+  const checkBtn = document.getElementById('checkLocationBtn');
+  const resultBox = document.getElementById('locationResult');
+
+  function haversineKm(a, b, c, d) {
+    const R = 6371, toRad = x => x * Math.PI / 180;
+    const dLat = toRad(c - a), dLng = toRad(d - b);
+    const x = Math.sin(dLat/2)**2 + Math.cos(toRad(a)) * Math.cos(toRad(c)) * Math.sin(dLng/2)**2;
+    return 2 * R * Math.asin(Math.sqrt(x));
+  }
+
+  function setResult(kind, title, body, action) {
+    resultBox.className = 'checker__result is-' + kind;
+    resultBox.replaceChildren();
+    const strong = document.createElement('strong'); strong.textContent = title;
+    resultBox.appendChild(strong);
+    resultBox.appendChild(document.createTextNode(body));
+    if (action) {
+      const a = document.createElement('a');
+      a.className = 'btn btn--primary';
+      a.href = action.href;
+      a.textContent = action.label;
+      if (action.href.startsWith('#')) a.setAttribute('data-tab-link', 'contact');
+      else { a.target = '_blank'; a.rel = 'noopener'; }
+      resultBox.appendChild(a);
+    }
+  }
+
+  if (checkBtn) checkBtn.addEventListener('click', () => {
+    if (!navigator.geolocation) {
+      setResult('error', 'Location not supported', 'Your browser can’t read your location. Call or WhatsApp us and we’ll check your area by hand.', { href: 'https://wa.me/9779802596081', label: 'Ask on WhatsApp' });
+      return;
+    }
+    checkBtn.disabled = true;
+    checkBtn.textContent = 'Checking your location…';
+    navigator.geolocation.getCurrentPosition(pos => {
+      checkBtn.disabled = false;
+      checkBtn.textContent = 'Use my current location';
+      const lat = pos.coords.latitude, lng = pos.coords.longitude;
+      const acc = Math.round(pos.coords.accuracy);
+      const inBox = lat >= ZONE.minLat && lat <= ZONE.maxLat && lng >= ZONE.minLng && lng <= ZONE.maxLng;
+      const km = haversineKm(lat, lng, ZONE.lat, ZONE.lng);
+      const coords = ` (${lat.toFixed(4)}, ${lng.toFixed(4)} · ±${acc}m)`;
+      if (inBox && km <= ZONE.maxKm) {
+        setResult('good', 'You’re covered.', `You’re about ${km.toFixed(1)} km from our office${coords}. We can install CCTV or networking at your address.`, { href: '#contact', label: 'Request a free site visit' });
+      } else if (km <= ZONE.maxKm + 10) {
+        setResult('edge', 'Right on the edge.', `You’re about ${km.toFixed(1)} km from our office${coords}. Likely reachable. Send us your area and we’ll confirm.`, { href: 'https://wa.me/9779802596081?text=Hello%20Sajilo%20Digital%2C%20I%20am%20just%20outside%20your%20service%20area.%20Can%20you%20cover%20me%3F', label: 'Ask about my area' });
+      } else {
+        setResult('out', 'Outside the zone for now.', `You’re about ${km.toFixed(1)} km from our office${coords}. We’re expanding, so tell us where you are and we’ll let you know when we arrive.`, { href: 'https://wa.me/9779802596081?text=Hello%20Sajilo%20Digital%2C%20I%20am%20outside%20your%20coverage%20area.%20Please%20notify%20me%20when%20service%20is%20available%20in%20my%20area.', label: 'Notify me' });
+      }
+    }, err => {
+      checkBtn.disabled = false;
+      checkBtn.textContent = 'Use my current location';
+      const denied = err.code === err.PERMISSION_DENIED;
+      setResult('error', denied ? 'Location permission denied.' : 'Location unavailable.', denied ? 'No problem. Send us your ward or landmark on WhatsApp and we’ll confirm coverage.' : 'We couldn’t get a fix. Try again, or just send us your area on WhatsApp.', { href: 'https://wa.me/9779802596081', label: 'Ask on WhatsApp' });
+    }, { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 });
+  });
+
+  // ------------------------------------------------------------------
+  // Boot
+  // ------------------------------------------------------------------
+  document.getElementById('year').textContent = new Date().getFullYear();
+  showTab(currentTab(), { scroll: false });
+  startHeroReveal();
+</script>
+
+<script>
+  // Slots: swap a stand-in for the real photo with hallmarkSlots({ hero: 'photo.jpg' })
+  window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+  document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });
+</script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a686790348862dce',t:'MTc5NzAxMjkwNQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a686790348862dce',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
