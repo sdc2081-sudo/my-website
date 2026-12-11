@@ -120,23 +120,132 @@ button:disabled, .btn:disabled, input:disabled, select:disabled, textarea:disabl
 main > .tab-content > .section:last-of-type:not(.band) { padding-bottom: var(--section-gap); }
 
 /* ------------------------------------------------------------------ */
-/* Hero (Stage)                                                        */
+/* Hero (Stage) — dark monitoring wall                                   */
 /* ------------------------------------------------------------------ */
 
-.hero { display: flex; flex-direction: column; justify-content: center; flex: 1 0 auto; min-height: calc(100dvh - 64px - 180px); padding-bottom: 0; }
+.hero {
+  display: flex; flex-direction: column; justify-content: center; flex: 1 0 auto;
+  min-height: calc(100dvh - 64px - 180px); padding-bottom: 0;
+  background: var(--color-paper);
+}
 .hero > .container { width: 100%; padding-top: var(--space-xl); padding-bottom: var(--space-xl); }
 .hero__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--gap-columns); align-items: center; }
-.hero h1 { font-size: var(--text-display); max-width: 12ch; }
-.hero .lead { margin-top: var(--space-lg); }
+.hero__copy h1 { font-size: var(--text-display); max-width: 12ch; }
+.hero__copy .lead { margin-top: var(--space-lg); }
 .hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
-.hero__frame { position: relative; border-radius: var(--radius-card); overflow: hidden; aspect-ratio: 4 / 3.1; }
-.hero__frame[data-slot] { background: var(--color-paper-3); }
-.hero__frame::after {
-  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
-  outline: 1px solid color-mix(in oklab, var(--color-ink) 12%, transparent); outline-offset: -1px; z-index: 2;
-}
-.hero__frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% 45%; }
 
+/* Status LEDs: the blinking detail that reads as "powered on" */
+.led {
+  display: inline-block; width: 6px; height: 6px; border-radius: 50%;
+  background: var(--color-muted); flex-shrink: 0;
+}
+.led--live {
+  background: var(--color-success);
+  box-shadow: 0 0 0 3px color-mix(in oklab, var(--color-success) 22%, transparent);
+  animation: ledPulse 2.4s var(--ease-in-out) infinite;
+}
+.led--rec {
+  background: var(--color-accent);
+  box-shadow: 0 0 0 3px color-mix(in oklab, var(--color-accent) 20%, transparent);
+  animation: recBlink 1.6s steps(1, end) infinite;
+}
+@keyframes ledPulse {
+  0%, 100% { opacity: 1; box-shadow: 0 0 0 3px color-mix(in oklab, var(--color-success) 22%, transparent); }
+  50%      { opacity: 0.55; box-shadow: 0 0 0 5px color-mix(in oklab, var(--color-success) 8%, transparent); }
+}
+@keyframes recBlink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.25; } }
+
+/* The wall itself */
+.camwall {
+  position: relative;
+  isolation: isolate;
+  background: var(--color-ink);
+  border-radius: var(--radius-card);
+  padding: var(--space-sm);
+  box-shadow:
+    0 30px 70px -30px color-mix(in oklab, var(--color-ink) 60%, transparent),
+    0 0 0 1px color-mix(in oklab, var(--color-ink) 9%, transparent);
+}
+.camwall__bar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: var(--space-2xs) var(--space-2xs) var(--space-sm);
+  font-size: 0.8125rem;
+  color: color-mix(in oklab, var(--color-paper) 66%, var(--color-ink));
+}
+.camwall__chan { display: inline-flex; align-items: center; gap: var(--space-2xs); }
+.camwall__rec { display: inline-flex; align-items: center; gap: var(--space-2xs); color: var(--color-accent); }
+.camwall__feed {
+  position: relative; overflow: hidden; margin: 0;
+  border-radius: 3px; aspect-ratio: 4 / 3.05;
+  background: var(--color-ink-2);
+}
+.camwall__feed img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; object-position: 62% 45%;
+  filter: saturate(0.72) contrast(1.06) brightness(0.88);
+  transform: scale(1.04);
+}
+
+/* Scanline sweep — the single strongest "CCTV" signal */
+.camwall__scan {
+  position: absolute; left: 0; right: 0; height: 34%;
+  background: linear-gradient(to bottom,
+    transparent 0%,
+    color-mix(in oklab, var(--color-paper) 10%, transparent) 45%,
+    color-mix(in oklab, var(--color-paper) 16%, transparent) 50%,
+    color-mix(in oklab, var(--color-paper) 10%, transparent) 55%,
+    transparent 100%);
+  animation: scanSweep 6.5s linear infinite;
+  pointer-events: none; z-index: 3;
+}
+@keyframes scanSweep {
+  0%   { transform: translateY(-120%); }
+  100% { transform: translateY(400%); }
+}
+
+/* Vignette + faint pixel grid */
+.camwall__vig {
+  position: absolute; inset: 0; pointer-events: none; z-index: 2;
+  background:
+    repeating-linear-gradient(to bottom, color-mix(in oklab, black 9%, transparent) 0 1px, transparent 1px 3px),
+    radial-gradient(120% 100% at 50% 50%, transparent 45%, color-mix(in oklab, black 55%, transparent) 100%);
+  mix-blend-mode: multiply;
+}
+
+/* Framing corners */
+.camwall__corner {
+  position: absolute; width: 18px; height: 18px; z-index: 4; pointer-events: none;
+  border-color: color-mix(in oklab, var(--color-paper) 55%, transparent);
+  border-style: solid; border-width: 0;
+}
+.camwall__corner--tl { top: 10px; left: 10px; border-top-width: 2px; border-left-width: 2px; }
+.camwall__corner--tr { top: 10px; right: 10px; border-top-width: 2px; border-right-width: 2px; }
+.camwall__corner--bl { bottom: 10px; left: 10px; border-bottom-width: 2px; border-left-width: 2px; }
+.camwall__corner--br { bottom: 10px; right: 10px; border-bottom-width: 2px; border-right-width: 2px; }
+
+.camwall__stamp {
+  position: absolute; left: 28px; bottom: 18px; z-index: 4;
+  font-family: var(--font-outlier); font-size: 0.75rem;
+  color: color-mix(in oklab, var(--color-paper) 85%, transparent);
+  text-shadow: 0 1px 3px color-mix(in oklab, black 70%, transparent);
+}
+.camwall__chans {
+  display: flex; align-items: center; gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-2xs) var(--space-2xs);
+  font-size: 0.8125rem;
+  color: color-mix(in oklab, var(--color-paper) 60%, var(--color-ink));
+}
+.camwall__ch { display: inline-flex; align-items: center; gap: var(--space-2xs); }
+.camwall__ch .led { width: 5px; height: 5px; background: color-mix(in oklab, var(--color-paper) 40%, var(--color-ink)); }
+.camwall__ch .led--live { background: var(--color-success); }
+.camwall__state { margin-left: auto; color: var(--color-success); }
+
+@media (prefers-reduced-motion: reduce) {
+  .led--live, .led--rec, .camwall__scan { animation: none; }
+  .camwall__scan { display: none; }
+}
+
+/* The four promises under the hero */
 .facts { margin-top: clamp(var(--space-xl), 6vh, var(--space-2xl)); border-top: var(--rule-hair) solid var(--color-rule); }
 .facts ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .facts li {
@@ -198,7 +307,19 @@ a.row-item:hover { background: color-mix(in oklab, var(--color-paper-2) 55%, tra
 /* Bands, statement, close                                             */
 /* ------------------------------------------------------------------ */
 
-.band { background: var(--color-ink); color: var(--color-paper); }
+.band {
+  position: relative; isolation: isolate;
+  background: var(--color-ink); color: var(--color-paper);
+}
+/* Faint grid wash: gives dark panels the grain of a rack/console face */
+.band::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    linear-gradient(to right, color-mix(in oklab, var(--color-paper) 5%, transparent) 1px, transparent 1px) 0 0 / 64px 64px,
+    linear-gradient(to bottom, color-mix(in oklab, var(--color-paper) 5%, transparent) 1px, transparent 1px) 0 0 / 64px 64px,
+    radial-gradient(90% 120% at 15% 0%, color-mix(in oklab, var(--color-paper) 7%, transparent) 0%, transparent 55%);
+  mask-image: radial-gradient(120% 100% at 50% 0%, black 0%, transparent 78%);
+}
 .band h2, .band h3 { color: var(--color-paper); }
 .band .lead { color: color-mix(in oklab, var(--color-paper) 78%, var(--color-ink)); }
 .close { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap-columns); align-items: end; }
@@ -212,6 +333,14 @@ a.row-item:hover { background: color-mix(in oklab, var(--color-paper-2) 55%, tra
 }
 .phone-big:hover { color: var(--color-accent); }
 .phone-big svg { display: block; margin-top: var(--space-xs); overflow: visible; width: 64px; height: 18px; }
+.phone-big svg path, .phone-big svg line { stroke-dasharray: 40; stroke-dashoffset: 40; animation: drawArc 1.1s var(--ease-out) 0.2s forwards; }
+.phone-big svg path:nth-child(2) { animation-delay: 0.36s; }
+.phone-big svg path:nth-child(3) { animation-delay: 0.52s; }
+.phone-big:hover svg path { animation-play-state: paused; stroke-dashoffset: 0; }
+@keyframes drawArc { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .phone-big svg path, .phone-big svg line { animation: none; stroke-dashoffset: 0; stroke-dasharray: none; }
+}
 .close__actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
 .hours { font-family: var(--font-outlier); font-size: 0.8125rem; color: color-mix(in oklab, var(--color-paper) 65%, var(--color-ink)); }
 
@@ -307,6 +436,25 @@ a.row-item:hover { background: color-mix(in oklab, var(--color-paper-2) 55%, tra
   box-shadow: 0 14px 32px -12px color-mix(in oklab, var(--color-ink) 26%, transparent);
 }
 .client-card__head { display: flex; align-items: flex-start; gap: var(--space-md); }
+
+/* Rotating wireframe globe on the BT Suppliers card.
+   The meridians squash and unsquash in sync, which is how a wireframe
+   sphere reads as turning rather than spinning flat. */
+.client-card__icon--globe { overflow: visible; }
+.globe__meridian { transform-origin: 12px 12px; animation: globeTurn 7s var(--ease-in-out) infinite; }
+.globe__meridian:nth-of-type(2) { animation-delay: -0.35s; }
+.globe__meridian:nth-of-type(3) { animation-delay: -0.7s; }
+@keyframes globeTurn {
+  0%   { transform: scaleX(1); }
+  25%  { transform: scaleX(0.18); }
+  50%  { transform: scaleX(-1); }
+  75%  { transform: scaleX(-0.18); }
+  100% { transform: scaleX(1); }
+}
+.client-card:hover .globe__meridian { animation-duration: 2.2s; }
+@media (prefers-reduced-motion: reduce) {
+  .globe__meridian { animation: none; }
+}
 .client-card__icon {
   flex-shrink: 0; display: grid; place-items: center; width: 46px; height: 46px;
   border-radius: 6px; background: var(--color-paper-2); color: var(--color-ink);
@@ -399,6 +547,12 @@ a.row-item:hover { background: color-mix(in oklab, var(--color-paper-2) 55%, tra
 .js .area-cards [data-reveal]:nth-child(1) { transition-delay: 0ms; }
 .js .area-cards [data-reveal]:nth-child(2) { transition-delay: 80ms; }
 .js .area-cards [data-reveal]:nth-child(3) { transition-delay: 160ms; }
+
+.js .rows [data-reveal]:nth-child(1) { transition-delay: 0ms; }
+.js .rows [data-reveal]:nth-child(2) { transition-delay: 60ms; }
+.js .rows [data-reveal]:nth-child(3) { transition-delay: 120ms; }
+.js .rows [data-reveal]:nth-child(4) { transition-delay: 180ms; }
+.js .rows [data-reveal]:nth-child(5) { transition-delay: 240ms; }
 
 /* The generic [data-reveal] rule outranks the card hover, which would freeze
    the lift at transform:none. Restore the interaction at card specificity and

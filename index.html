@@ -94,7 +94,7 @@
     <section class="hero">
       <div class="container">
         <div class="hero__grid">
-          <div>
+          <div class="hero__copy">
             <h1>Security that shows up when you call.</h1>
             <p class="lead">CCTV and networking across Bara, installed by a certified local team.</p>
             <div class="hero__actions">
@@ -102,9 +102,31 @@
               <a class="btn btn--outline" href="#services" data-tab-link="services">See what we install</a>
             </div>
           </div>
-          <figure class="hero__frame" data-slot="hero" data-alt="A technician fixing a CCTV camera on a shopfront wall, a second worker below holding the cable">
-            <img src="images/crew-1536.webp" srcset="images/crew-800.webp 800w, images/crew-1280.webp 1280w, images/crew-1536.webp 1536w" sizes="(max-width: 60rem) 100vw, 55vw" width="1536" height="1024" alt="A technician fixing a CCTV camera on a shopfront wall, a second worker below holding the cable" fetchpriority="high">
-          </figure>
+
+          <!-- Live monitoring wall: the thing that says "security" before a word is read -->
+          <div class="camwall">
+            <div class="camwall__bar">
+              <span class="camwall__chan"><span class="led led--live"></span>CAM 01 &middot; Shopfront</span>
+              <span class="camwall__rec"><span class="led led--rec"></span>REC</span>
+            </div>
+            <figure class="camwall__feed">
+              <img src="images/crew-1536.webp" srcset="images/crew-800.webp 800w, images/crew-1280.webp 1280w, images/crew-1536.webp 1536w" sizes="(max-width: 60rem) 100vw, 55vw" width="1536" height="1024" alt="A technician fixing a CCTV camera on a shopfront wall, a second worker below holding the cable" fetchpriority="high">
+              <span class="camwall__scan" aria-hidden="true"></span>
+              <span class="camwall__vig" aria-hidden="true"></span>
+              <span class="camwall__corner camwall__corner--tl" aria-hidden="true"></span>
+              <span class="camwall__corner camwall__corner--tr" aria-hidden="true"></span>
+              <span class="camwall__corner camwall__corner--bl" aria-hidden="true"></span>
+              <span class="camwall__corner camwall__corner--br" aria-hidden="true"></span>
+              <span class="camwall__stamp" aria-hidden="true"><span class="camwall__clock" id="camClock">--:--:--</span> &middot; 1080p</span>
+            </figure>
+            <div class="camwall__chans">
+              <span class="camwall__ch"><span class="led"></span>01</span>
+              <span class="camwall__ch"><span class="led"></span>02</span>
+              <span class="camwall__ch"><span class="led"></span>03</span>
+              <span class="camwall__ch"><span class="led led--live"></span>04</span>
+              <span class="camwall__state">System online</span>
+            </div>
+          </div>
         </div>
 
         <div class="facts" data-reveal>
@@ -422,7 +444,7 @@
         <dl class="ledger">
           <div><dt>Address</dt><dd>Sajilo Digital Communication, Jeetpur-Simara-3, Bajani, opposite Malpot, Bara, Nepal</dd></div>
           <div><dt>Phone &amp; WhatsApp</dt><dd><a href="tel:+9779802596081">+977 9802 596 081</a></dd></div>
-          <div><dt>Email</dt><dd><a href="/cdn-cgi/l/email-protection#9ceff8ffaeaca4addcfbf1fdf5f0b2fff3f1"><span class="__cf_email__" data-cfemail="700314134240484130171d11191c5e131f1d">[email&#160;protected]</span></a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:sdc2081@gmail.com">sdc2081@gmail.com</a></dd></div>
           </dl>
       </div>
     </section>
@@ -441,7 +463,14 @@
         <ul class="client-cards">
           <li class="client-card" data-reveal>
             <div class="client-card__head">
-              <span class="client-card__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+              <span class="client-card__icon client-card__icon--globe" aria-hidden="true"><svg class="globe" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <ellipse class="globe__meridian" cx="12" cy="12" rx="10" ry="4"/>
+                <ellipse class="globe__meridian" cx="12" cy="12" rx="5" ry="4"/>
+                <ellipse class="globe__meridian" cx="12" cy="12" rx="1.5" ry="4"/>
+                <path d="M2 12h20"/>
+                <path d="M12 2a15.3 15.3 0 0 1 0 20a15.3 15.3 0 0 1 0-20z"/>
+              </svg></span>
               <div>
                 <h3>BT Suppliers</h3>
                 <p class="client-card__place">btsuppliers.com.np</p>
@@ -655,9 +684,9 @@
                 <span><span class="k">Chat on WhatsApp</span><span class="v">+977 9802 596 081</span></span>
                 <svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
               </a>
-              <a href="/cdn-cgi/l/email-protection#295a4d4a1b191118694e44484045074a4644">
+              <a href="mailto:sdc2081@gmail.com">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-                <span><span class="k">Send an email</span><span class="v"><span class="__cf_email__" data-cfemail="6516010657555d54250208040c094b060a08">[email&#160;protected]</span></span></span>
+                <span><span class="k">Send an email</span><span class="v">sdc2081@gmail.com</span></span>
                 <svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
               </a>
               <a href="https://maps.google.com/?q=27.150722,84.968472" target="_blank" rel="noopener">
@@ -709,7 +738,7 @@
     <div class="site-foot__contact">
       <a href="tel:+9779802596081">+977 9802 596 081</a>
       <span>Jeetpur-Simara-3, Bajani, opposite Malpot, Bara</span>
-      <a href="/cdn-cgi/l/email-protection#1665727524262e2756717b777f7a3875797b"><span class="__cf_email__" data-cfemail="f7849394c5c7cfc6b7909a969e9bd994989a">[email&#160;protected]</span></a>
+      <a href="mailto:sdc2081@gmail.com">sdc2081@gmail.com</a>
     </div>
     <div class="site-foot__legal">
       <span>© <span id="year">2026</span> Sajilo Digital Communication</span>
@@ -718,7 +747,7 @@
   </div>
 </footer>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+<script>
   // ------------------------------------------------------------------
   // Tabs, hash-routed so every page can be linked and shared
   // ------------------------------------------------------------------
@@ -842,6 +871,39 @@
     }, { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 });
   });
 
+  // ------------------------------------------------------------------
+  // Live camera timestamp — the detail that sells the monitoring wall
+  // ------------------------------------------------------------------
+  const clockEl = document.getElementById('camClock');
+  if (clockEl) {
+    const pad = (n) => String(n).padStart(2, '0');
+    const tick = () => {
+      const d = new Date();
+      clockEl.textContent = `${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`;
+    };
+    tick();
+    setInterval(tick, 1000);
+  }
+
+  // ------------------------------------------------------------------
+  // Scroll parallax on the monitoring wall — gentle, rAF-throttled
+  // ------------------------------------------------------------------
+  const wall = document.querySelector('.camwall');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (wall && !reduce.matches) {
+    let ticking = false;
+    const move = () => {
+      const r = wall.getBoundingClientRect();
+      const progress = (r.top + r.height / 2 - window.innerHeight / 2) / window.innerHeight;
+      wall.style.transform = `translate3d(0, ${(-progress * 18).toFixed(2)}px, 0)`;
+      ticking = false;
+    };
+    window.addEventListener('scroll', () => {
+      if (!ticking) { ticking = true; requestAnimationFrame(move); }
+    }, { passive: true });
+    move();
+  }
+
   // Boot
   document.getElementById('year').textContent = new Date().getFullYear();
   showTab(currentTab(), { scroll: false });
@@ -853,5 +915,5 @@
   window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
   document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });
 </script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a686cf8eaa752f9a',t:'MTc5NzAxNjQ1MA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a686cf8eaa752f9a',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 </html>
